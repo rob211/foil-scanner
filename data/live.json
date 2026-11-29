@@ -1,19 +1,19 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-30T08:01:25.428543+11:00",
+  "generated_at": "2026-11-30T08:31:16.640157+11:00",
   "obs": {
     "station": "Bellambi",
-    "time": "2026-11-30T07:30:00+11:00",
-    "speed_kn": 3.8,
-    "gust_kn": 4.9,
-    "dir_deg": 247.5
+    "time": "2026-11-30T08:00:00+11:00",
+    "speed_kn": 7.0,
+    "gust_kn": 9.2,
+    "dir_deg": 90.0
   },
   "holfuy": null,
   "port_kembla": {
     "station": "Port Kembla Harbour",
-    "time": "2026-11-30T07:30:00+11:00",
-    "speed_kn": 3.8,
-    "gust_kn": 9.2,
+    "time": "2026-11-30T08:00:00+11:00",
+    "speed_kn": 5.9,
+    "gust_kn": 10.3,
     "dir_deg": 202.5
   },
   "checks": [],
@@ -22,9 +22,9 @@
     {
       "location": "ocean",
       "station": "Bellambi",
-      "observed_kn": 3.8,
+      "observed_kn": 7.0,
       "forecast_kn": 8.3,
-      "gap_kn": -4.5,
+      "gap_kn": -1.3,
       "flagged": false
     }
   ],
