@@ -1,41 +1,35 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-01T03:01:15.173109+11:00",
+  "generated_at": "2026-12-01T05:01:24.706452+11:00",
   "sources": {
     "open_meteo_sun": {
       "ok": false,
       "fetched_at": null,
       "detail": null,
-      "error": "FetchError: GET https://api.open-meteo.com/v1/forecast failed after 5 attempts: HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=30)"
+      "error": "FetchError: GET https://api.open-meteo.com/v1/forecast failed after 5 attempts: 429 Client Error: Too Many Requests for url: https://api.open-meteo.com/v1/forecast?latitude=-34.53&longitude=150.84&daily=sunrise%2Csunset&timezone=Australia%2FSydney&forecast_days=7"
     },
     "open_meteo_wind_lake": {
-      "ok": true,
-      "fetched_at": "2026-12-01T03:05:25.507944+11:00",
+      "ok": false,
+      "fetched_at": null,
       "detail": null,
-      "error": null
+      "error": "FetchError: GET https://api.open-meteo.com/v1/forecast failed after 5 attempts: 429 Client Error: Too Many Requests for url: https://api.open-meteo.com/v1/forecast?latitude=-34.53&longitude=150.84&hourly=wind_speed_10m%2Cwind_direction_10m%2Cwind_gusts_10m&models=gfs_seamless%2Cecmwf_ifs025%2Cicon_seamless%2Cukmo_seamless&wind_speed_unit=kn&timezone=Australia%2FSydney&forecast_days=7"
     },
     "open_meteo_wind_entrance": {
       "ok": true,
-      "fetched_at": "2026-12-01T03:05:25.730467+11:00",
+      "fetched_at": "2026-12-01T05:02:59.747938+11:00",
       "detail": null,
       "error": null
     },
     "open_meteo_wind_ocean": {
       "ok": true,
-      "fetched_at": "2026-12-01T03:05:25.989334+11:00",
+      "fetched_at": "2026-12-01T05:02:59.779683+11:00",
       "detail": null,
       "error": null
     },
     "open_meteo_marine": {
       "ok": true,
-      "fetched_at": "2026-12-01T03:05:26.555326+11:00",
+      "fetched_at": "2026-12-01T05:03:00.664477+11:00",
       "detail": null,
-      "error": null
-    },
-    "entrance_grid": {
-      "ok": true,
-      "fetched_at": null,
-      "detail": "entrance forecast identical to lake: same model grid cell, no entrance-specific signal",
       "error": null
     }
   },
@@ -43,123 +37,99 @@
   "expected_today": [
     {
       "time": "2026-12-01T00:00:00+11:00",
-      "lake": 6.3,
-      "ocean": 8.3
+      "ocean": 8.7
     },
     {
       "time": "2026-12-01T01:00:00+11:00",
-      "lake": 5.7,
-      "ocean": 8.0
+      "ocean": 7.9
     },
     {
       "time": "2026-12-01T02:00:00+11:00",
-      "lake": 4.8,
-      "ocean": 7.5
+      "ocean": 7.2
     },
     {
       "time": "2026-12-01T03:00:00+11:00",
-      "lake": 4.3,
       "ocean": 6.3
     },
     {
       "time": "2026-12-01T04:00:00+11:00",
-      "lake": 3.2,
       "ocean": 5.8
     },
     {
       "time": "2026-12-01T05:00:00+11:00",
-      "lake": 1.4,
       "ocean": 5.0
     },
     {
       "time": "2026-12-01T06:00:00+11:00",
-      "lake": 0.9,
-      "ocean": 4.8
+      "ocean": 5.1
     },
     {
       "time": "2026-12-01T07:00:00+11:00",
-      "lake": 1.2,
-      "ocean": 4.6
+      "ocean": 5.3
     },
     {
       "time": "2026-12-01T08:00:00+11:00",
-      "lake": 2.5,
-      "ocean": 5.6
+      "ocean": 6.2
     },
     {
       "time": "2026-12-01T09:00:00+11:00",
-      "lake": 3.7,
-      "ocean": 6.6
+      "ocean": 7.4
     },
     {
       "time": "2026-12-01T10:00:00+11:00",
-      "lake": 5.4,
-      "ocean": 7.7
+      "ocean": 8.4
     },
     {
       "time": "2026-12-01T11:00:00+11:00",
-      "lake": 8.6,
-      "ocean": 9.2
+      "ocean": 9.8
     },
     {
       "time": "2026-12-01T12:00:00+11:00",
-      "lake": 10.5,
-      "ocean": 10.3
+      "ocean": 10.9
     },
     {
       "time": "2026-12-01T13:00:00+11:00",
-      "lake": 12.7,
-      "ocean": 11.6
+      "ocean": 11.9
     },
     {
       "time": "2026-12-01T14:00:00+11:00",
-      "lake": 14.9,
-      "ocean": 12.3
+      "ocean": 12.9
     },
     {
       "time": "2026-12-01T15:00:00+11:00",
-      "lake": 16.2,
-      "ocean": 13.1
+      "ocean": 14.3
     },
     {
       "time": "2026-12-01T16:00:00+11:00",
-      "lake": 16.5,
-      "ocean": 13.6
+      "ocean": 15.2
     },
     {
       "time": "2026-12-01T17:00:00+11:00",
-      "lake": 16.6,
-      "ocean": 13.7
+      "ocean": 15.7
     },
     {
       "time": "2026-12-01T18:00:00+11:00",
-      "lake": 14.5,
-      "ocean": 12.4
+      "ocean": 14.7
     },
     {
       "time": "2026-12-01T19:00:00+11:00",
-      "lake": 11.7,
-      "ocean": 10.5
+      "ocean": 12.3
     },
     {
       "time": "2026-12-01T20:00:00+11:00",
-      "lake": 9.4,
-      "ocean": 8.9
+      "ocean": 10.5
     },
     {
       "time": "2026-12-01T21:00:00+11:00",
-      "lake": 7.2,
-      "ocean": 7.8
+      "ocean": 9.2
     },
     {
       "time": "2026-12-01T22:00:00+11:00",
-      "lake": 6.8,
-      "ocean": 7.9
+      "ocean": 8.7
     },
     {
       "time": "2026-12-01T23:00:00+11:00",
-      "lake": 6.6,
-      "ocean": 8.0
+      "ocean": 8.1
     }
   ],
   "windows": [],
