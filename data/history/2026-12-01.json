@@ -1,34 +1,34 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-01T07:01:17.389090+11:00",
+  "generated_at": "2026-12-01T09:01:13.942642+11:00",
   "sources": {
     "open_meteo_sun": {
       "ok": true,
-      "fetched_at": "2026-12-01T07:01:17.482199+11:00",
+      "fetched_at": "2026-12-01T09:01:14.055600+11:00",
       "detail": null,
       "error": null
     },
     "open_meteo_wind_lake": {
       "ok": true,
-      "fetched_at": "2026-12-01T07:01:17.567056+11:00",
+      "fetched_at": "2026-12-01T09:01:14.175655+11:00",
       "detail": null,
       "error": null
     },
     "open_meteo_wind_entrance": {
       "ok": true,
-      "fetched_at": "2026-12-01T07:01:17.716536+11:00",
+      "fetched_at": "2026-12-01T09:01:14.280134+11:00",
       "detail": null,
       "error": null
     },
     "open_meteo_wind_ocean": {
       "ok": true,
-      "fetched_at": "2026-12-01T07:01:17.864066+11:00",
+      "fetched_at": "2026-12-01T09:01:14.396236+11:00",
       "detail": null,
       "error": null
     },
     "open_meteo_marine": {
       "ok": true,
-      "fetched_at": "2026-12-01T07:01:18.305779+11:00",
+      "fetched_at": "2026-12-01T09:01:14.964896+11:00",
       "detail": null,
       "error": null
     },
@@ -68,33 +68,33 @@
     },
     {
       "time": "2026-12-01T05:00:00+11:00",
-      "lake": 1.4,
-      "ocean": 5.0
+      "lake": 2.0,
+      "ocean": 5.2
     },
     {
       "time": "2026-12-01T06:00:00+11:00",
-      "lake": 1.3,
-      "ocean": 5.1
+      "lake": 1.6,
+      "ocean": 5.2
     },
     {
       "time": "2026-12-01T07:00:00+11:00",
-      "lake": 2.2,
-      "ocean": 5.3
+      "lake": 2.8,
+      "ocean": 5.8
     },
     {
       "time": "2026-12-01T08:00:00+11:00",
-      "lake": 3.3,
-      "ocean": 6.2
+      "lake": 3.7,
+      "ocean": 6.5
     },
     {
       "time": "2026-12-01T09:00:00+11:00",
-      "lake": 4.9,
-      "ocean": 7.4
+      "lake": 5.9,
+      "ocean": 7.9
     },
     {
       "time": "2026-12-01T10:00:00+11:00",
-      "lake": 6.5,
-      "ocean": 8.4
+      "lake": 7.2,
+      "ocean": 8.9
     },
     {
       "time": "2026-12-01T11:00:00+11:00",
@@ -158,8 +158,8 @@
     },
     {
       "time": "2026-12-01T23:00:00+11:00",
-      "lake": 6.6,
-      "ocean": 8.1
+      "lake": 6.7,
+      "ocean": 8.2
     }
   ],
   "windows": [
@@ -232,12 +232,12 @@
       "start": "2026-12-02T09:38:10.909091+11:00",
       "end": "2026-12-02T15:48:00+11:00",
       "grade": "yellow",
-      "peak_median_kn": 8.3,
+      "peak_median_kn": 8.7,
       "direction_deg": 321.0,
       "models_agreeing": 4,
       "model_values": {
         "GFS": 5.1,
-        "ECMWF": 7.2,
+        "ECMWF": 8.1,
         "ICON": 11.3,
         "UKMO": 9.3
       },
@@ -266,12 +266,12 @@
       "start": "2026-12-02T15:48:00+11:00",
       "end": "2026-12-02T17:48:00+11:00",
       "grade": "green",
-      "peak_median_kn": 5.3,
-      "direction_deg": 134.0,
+      "peak_median_kn": 5.2,
+      "direction_deg": 135.0,
       "models_agreeing": 4,
       "model_values": {
         "GFS": 3.8,
-        "ECMWF": 6.8,
+        "ECMWF": 6.7,
         "ICON": 9.9,
         "UKMO": 2.8
       },
@@ -296,12 +296,12 @@
       "start": "2026-12-03T10:53:20+11:00",
       "end": "2026-12-03T16:49:05.454545+11:00",
       "grade": "yellow",
-      "peak_median_kn": 10.6,
-      "direction_deg": 297.0,
+      "peak_median_kn": 10.5,
+      "direction_deg": 298.0,
       "models_agreeing": 4,
       "model_values": {
         "GFS": 9.3,
-        "ECMWF": 11.7,
+        "ECMWF": 11.6,
         "ICON": 9.4,
         "UKMO": 15.5
       },
@@ -331,11 +331,11 @@
       "end": "2026-12-03T18:49:05.454545+11:00",
       "grade": "green",
       "peak_median_kn": 5.6,
-      "direction_deg": 322.0,
+      "direction_deg": 325.0,
       "models_agreeing": 4,
       "model_values": {
         "GFS": 6.8,
-        "ECMWF": 3.8,
+        "ECMWF": 3.3,
         "ICON": 6.4,
         "UKMO": 4.8
       },
@@ -388,7 +388,7 @@
       "run_name": "Kanahooka / Berkeley",
       "date": "2026-12-04",
       "start": "2026-12-04T08:00:00+11:00",
-      "end": "2026-12-04T17:00:00+11:00",
+      "end": "2026-12-04T15:00:00+11:00",
       "grade": "watch",
       "peak_median_kn": 19.1,
       "direction_deg": 283.0,
@@ -444,12 +444,12 @@
       "start": "2026-12-04T12:00:00+11:00",
       "end": "2026-12-04T17:00:00+11:00",
       "grade": "yellow",
-      "peak_median_kn": 13.6,
-      "direction_deg": 280.0,
+      "peak_median_kn": 13.5,
+      "direction_deg": 281.0,
       "models_agreeing": 4,
       "model_values": {
         "GFS": 9.1,
-        "ECMWF": 15.1,
+        "ECMWF": 14.8,
         "ICON": 12.2,
         "UKMO": 18.6
       },
@@ -591,13 +591,14 @@
       "run_name": "South runs",
       "date": "2026-12-07",
       "start": "2026-12-07T08:00:00+11:00",
-      "end": "2026-12-07T10:00:00+11:00",
+      "end": "2026-12-07T13:00:00+11:00",
       "grade": "watch",
       "peak_median_kn": 15.4,
-      "direction_deg": 181.0,
-      "models_agreeing": 1,
+      "direction_deg": 174.0,
+      "models_agreeing": 2,
       "model_values": {
-        "GFS": 15.4
+        "GFS": 15.4,
+        "ECMWF": 15.5
       },
       "title_tags": [],
       "notes": [],
@@ -606,7 +607,7 @@
       "high_tide": null,
       "high_tide_m": null,
       "spots": null,
-      "watch": "1 of 4 models only (needs 2)",
+      "watch": "15 kn, needs 18",
       "tide_state": null,
       "confidence": "low (long range)",
       "live_status": "pending",
@@ -704,7 +705,7 @@
       "start": "2026-12-01T15:00:00+11:00",
       "end": "2026-12-01T20:00:00+11:00",
       "reason": "cross_swell",
-      "detail": "cross swell 1.3 m SSE, 99 deg off the wind"
+      "detail": "cross swell 1.3 m SSE, 104 deg off the wind"
     },
     {
       "trigger_id": "ne_ocean",
@@ -712,7 +713,7 @@
       "start": "2026-12-01T15:00:00+11:00",
       "end": "2026-12-01T20:00:00+11:00",
       "reason": "single_model",
-      "detail": "models never agree on the same hour: ['ecmwf_ifs025', 'gfs_seamless', 'icon_seamless', 'ukmo_seamless']"
+      "detail": "models never agree on the same hour: ['gfs_seamless', 'icon_seamless', 'ukmo_seamless']"
     },
     {
       "trigger_id": "ne_ocean",
