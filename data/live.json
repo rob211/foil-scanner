@@ -1,19 +1,19 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-30T14:31:15.557958+11:00",
+  "generated_at": "2026-11-30T15:01:16.182195+11:00",
   "obs": {
     "station": "Bellambi",
-    "time": "2026-11-30T14:00:00+11:00",
-    "speed_kn": 15.1,
-    "gust_kn": 17.8,
+    "time": "2026-11-30T14:30:00+11:00",
+    "speed_kn": 14.0,
+    "gust_kn": 16.2,
     "dir_deg": 135.0
   },
   "holfuy": null,
   "port_kembla": {
     "station": "Port Kembla Harbour",
-    "time": "2026-11-30T14:00:00+11:00",
+    "time": "2026-11-30T14:30:00+11:00",
     "speed_kn": 11.9,
-    "gust_kn": 16.2,
+    "gust_kn": 17.8,
     "dir_deg": 135.0
   },
   "checks": [],
@@ -22,15 +22,14 @@
     {
       "location": "ocean",
       "station": "Bellambi",
-      "observed_kn": 15.1,
-      "forecast_kn": 11.8,
-      "gap_kn": 3.3,
+      "observed_kn": 14.0,
+      "forecast_kn": 12.2,
+      "gap_kn": 1.8,
       "flagged": false
     }
   ],
   "token_expires_at": "2027-07-31 14:00:00 UTC",
   "notes": [
-    "Holfuy fetch failed, lake safety-net check skipped this hour: Holfuy 366: missing key 'wind'",
-    "sunrise/sunset unavailable, alerting on clock hours only: GET https://api.open-meteo.com/v1/forecast failed after 5 attempts: HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=30)"
+    "Holfuy fetch failed, lake safety-net check skipped this hour: Holfuy 366: missing key 'wind'"
   ]
 }
