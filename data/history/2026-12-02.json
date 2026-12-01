@@ -1,0 +1,167 @@
+{
+  "schema_version": 2,
+  "generated_at": "2026-12-02T01:00:44.848933+11:00",
+  "sources": {
+    "open_meteo_sun": {
+      "ok": false,
+      "fetched_at": null,
+      "detail": null,
+      "error": "FetchError: GET https://api.open-meteo.com/v1/forecast failed after 5 attempts: HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=30)"
+    },
+    "open_meteo_wind_lake": {
+      "ok": true,
+      "fetched_at": "2026-12-02T01:03:48.760246+11:00",
+      "detail": null,
+      "error": null
+    },
+    "open_meteo_wind_entrance": {
+      "ok": true,
+      "fetched_at": "2026-12-02T01:03:48.819708+11:00",
+      "detail": null,
+      "error": null
+    },
+    "open_meteo_wind_ocean": {
+      "ok": true,
+      "fetched_at": "2026-12-02T01:03:48.891715+11:00",
+      "detail": null,
+      "error": null
+    },
+    "open_meteo_marine": {
+      "ok": true,
+      "fetched_at": "2026-12-02T01:03:49.523171+11:00",
+      "detail": null,
+      "error": null
+    },
+    "entrance_grid": {
+      "ok": true,
+      "fetched_at": null,
+      "detail": "entrance forecast identical to lake: same model grid cell, no entrance-specific signal",
+      "error": null
+    }
+  },
+  "heartbeat_max_age_h": 8.0,
+  "expected_today": [
+    {
+      "time": "2026-12-02T00:00:00+11:00",
+      "lake": 6.5,
+      "ocean": 7.8
+    },
+    {
+      "time": "2026-12-02T01:00:00+11:00",
+      "lake": 6.3,
+      "ocean": 7.8
+    },
+    {
+      "time": "2026-12-02T02:00:00+11:00",
+      "lake": 5.9,
+      "ocean": 7.8
+    },
+    {
+      "time": "2026-12-02T03:00:00+11:00",
+      "lake": 5.9,
+      "ocean": 8.0
+    },
+    {
+      "time": "2026-12-02T04:00:00+11:00",
+      "lake": 6.1,
+      "ocean": 8.1
+    },
+    {
+      "time": "2026-12-02T05:00:00+11:00",
+      "lake": 6.0,
+      "ocean": 8.1
+    },
+    {
+      "time": "2026-12-02T06:00:00+11:00",
+      "lake": 5.7,
+      "ocean": 7.8
+    },
+    {
+      "time": "2026-12-02T07:00:00+11:00",
+      "lake": 5.1,
+      "ocean": 7.4
+    },
+    {
+      "time": "2026-12-02T08:00:00+11:00",
+      "lake": 5.2,
+      "ocean": 7.5
+    },
+    {
+      "time": "2026-12-02T09:00:00+11:00",
+      "lake": 6.5,
+      "ocean": 8.3
+    },
+    {
+      "time": "2026-12-02T10:00:00+11:00",
+      "lake": 8.8,
+      "ocean": 10.0
+    },
+    {
+      "time": "2026-12-02T11:00:00+11:00",
+      "lake": 10.0,
+      "ocean": 11.0
+    },
+    {
+      "time": "2026-12-02T12:00:00+11:00",
+      "lake": 9.2,
+      "ocean": 10.9
+    },
+    {
+      "time": "2026-12-02T13:00:00+11:00",
+      "lake": 9.4,
+      "ocean": 10.4
+    },
+    {
+      "time": "2026-12-02T14:00:00+11:00",
+      "lake": 8.3,
+      "ocean": 9.9
+    },
+    {
+      "time": "2026-12-02T15:00:00+11:00",
+      "lake": 5.7,
+      "ocean": 8.1
+    },
+    {
+      "time": "2026-12-02T16:00:00+11:00",
+      "lake": 5.5,
+      "ocean": 7.2
+    },
+    {
+      "time": "2026-12-02T17:00:00+11:00",
+      "lake": 4.3,
+      "ocean": 6.8
+    },
+    {
+      "time": "2026-12-02T18:00:00+11:00",
+      "lake": 5.8,
+      "ocean": 7.8
+    },
+    {
+      "time": "2026-12-02T19:00:00+11:00",
+      "lake": 5.8,
+      "ocean": 7.3
+    },
+    {
+      "time": "2026-12-02T20:00:00+11:00",
+      "lake": 4.5,
+      "ocean": 6.8
+    },
+    {
+      "time": "2026-12-02T21:00:00+11:00",
+      "lake": 3.3,
+      "ocean": 5.6
+    },
+    {
+      "time": "2026-12-02T22:00:00+11:00",
+      "lake": 3.3,
+      "ocean": 6.2
+    },
+    {
+      "time": "2026-12-02T23:00:00+11:00",
+      "lake": 4.4,
+      "ocean": 6.9
+    }
+  ],
+  "windows": [],
+  "near_misses": []
+}
