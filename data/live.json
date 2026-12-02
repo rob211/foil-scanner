@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-02T15:44:20.722906+11:00",
+  "generated_at": "2026-12-02T16:00:42.661001+11:00",
   "obs": {
     "station": "Bellambi",
     "time": "2026-12-02T15:30:00+11:00",
@@ -18,11 +18,6 @@
   },
   "checks": [
     {
-      "foil_key": "entrance_swell:2026-12-02:09",
-      "state": "miss",
-      "live_line": "onshore and too strong for the swell: 24 kn N at 15:30 (Bellambi)"
-    },
-    {
       "foil_key": "entrance_swell:2026-12-02:15",
       "state": "miss",
       "live_line": "onshore and too strong for the swell: 24 kn N at 15:30 (Bellambi)"
@@ -34,14 +29,14 @@
       "location": "ocean",
       "station": "Bellambi",
       "observed_kn": 23.8,
-      "forecast_kn": 8.4,
-      "gap_kn": 15.4,
+      "forecast_kn": 7.3,
+      "gap_kn": 16.5,
       "flagged": true
     }
   ],
-  "token_expires_at": null,
+  "token_expires_at": "2027-07-31 14:00:00 UTC",
   "notes": [
     "Holfuy fetch failed, lake safety-net check skipped this hour: Holfuy 366: missing key 'wind'",
-    "MODEL BUST (ocean): observed 24 kn vs forecast 8 kn at Bellambi"
+    "MODEL BUST (ocean): observed 24 kn vs forecast 7 kn at Bellambi"
   ]
 }
