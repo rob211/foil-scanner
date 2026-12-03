@@ -1,36 +1,48 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-04T06:30:20.744758+11:00",
+  "generated_at": "2026-12-04T07:00:20.869441+11:00",
   "obs": {
     "station": "Bellambi",
-    "time": "2026-12-04T06:00:00+11:00",
-    "speed_kn": 20.0,
-    "gust_kn": 25.9,
+    "time": "2026-12-04T06:30:00+11:00",
+    "speed_kn": 21.1,
+    "gust_kn": 27.0,
     "dir_deg": 292.5
   },
   "holfuy": null,
   "port_kembla": {
     "station": "Port Kembla Harbour",
-    "time": "2026-12-04T06:00:00+11:00",
-    "speed_kn": 14.0,
-    "gust_kn": 23.2,
-    "dir_deg": 270.0
+    "time": "2026-12-04T06:30:00+11:00",
+    "speed_kn": 15.1,
+    "gust_kn": 21.1,
+    "dir_deg": 292.5
   },
   "checks": [
     {
       "foil_key": "entrance_swell:2026-12-04:06",
       "state": "confirmed",
-      "live_line": "wind favourable for the swell: 20 kn WNW at 06:00 (Bellambi)"
+      "live_line": "wind favourable for the swell: 21 kn WNW at 06:30 (Bellambi)"
     }
   ],
-  "alerts": [],
+  "alerts": [
+    {
+      "trigger_id": "entrance_reverse",
+      "run_name": "Entrance reverse run (Boronia Ave)",
+      "station": "Bellambi",
+      "speed_kn": 21.1,
+      "dir_deg": 292.5,
+      "threshold_kn": 20.0,
+      "detail": "Run-in gate today: 14:00-16:48.",
+      "foil_key": "live-alert:2026-12-04:entrance",
+      "created": false
+    }
+  ],
   "bias": [
     {
       "location": "ocean",
       "station": "Bellambi",
-      "observed_kn": 20.0,
-      "forecast_kn": 12.2,
-      "gap_kn": 7.8,
+      "observed_kn": 21.1,
+      "forecast_kn": 13.1,
+      "gap_kn": 8.0,
       "flagged": false
     }
   ],
