@@ -1,20 +1,20 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-04T19:00:20.345681+11:00",
+  "generated_at": "2026-12-04T19:30:18.583968+11:00",
   "obs": {
     "station": "Bellambi",
-    "time": "2026-12-04T18:30:00+11:00",
+    "time": "2026-12-04T19:00:00+11:00",
     "speed_kn": 20.0,
-    "gust_kn": 25.9,
-    "dir_deg": 180.0
+    "gust_kn": 27.0,
+    "dir_deg": 202.5
   },
   "holfuy": null,
   "port_kembla": {
     "station": "Port Kembla Harbour",
-    "time": "2026-12-04T18:30:00+11:00",
-    "speed_kn": 10.8,
-    "gust_kn": 22.1,
-    "dir_deg": 202.5
+    "time": "2026-12-04T19:00:00+11:00",
+    "speed_kn": 11.9,
+    "gust_kn": 23.2,
+    "dir_deg": 180.0
   },
   "checks": [],
   "alerts": [
@@ -23,22 +23,22 @@
       "run_name": "Oak Flats to Berkeley",
       "station": "Bellambi",
       "speed_kn": 20.0,
-      "dir_deg": 180.0,
+      "dir_deg": 202.5,
       "threshold_kn": 18.0,
       "detail": "",
       "foil_key": "live-alert:2026-12-04:lake",
-      "created": true
+      "created": false
     },
     {
       "trigger_id": "south_ocean",
       "run_name": "South runs",
       "station": "Bellambi",
       "speed_kn": 20.0,
-      "dir_deg": 180.0,
+      "dir_deg": 202.5,
       "threshold_kn": 18.0,
       "detail": "",
       "foil_key": "live-alert:2026-12-04:ocean",
-      "created": true
+      "created": false
     }
   ],
   "bias": [
