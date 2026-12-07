@@ -1,20 +1,20 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-08T08:31:16.777326+11:00",
+  "generated_at": "2026-12-08T09:01:05.037219+11:00",
   "obs": {
     "station": "Bellambi",
-    "time": "2026-12-08T08:00:00+11:00",
+    "time": "2026-12-08T08:30:00+11:00",
     "speed_kn": 4.9,
-    "gust_kn": 5.9,
-    "dir_deg": 247.5
+    "gust_kn": 7.0,
+    "dir_deg": 225.0
   },
   "holfuy": null,
   "port_kembla": {
     "station": "Port Kembla Harbour",
-    "time": "2026-12-08T08:00:00+11:00",
-    "speed_kn": 2.2,
-    "gust_kn": 3.2,
-    "dir_deg": 202.5
+    "time": "2026-12-08T08:30:00+11:00",
+    "speed_kn": 4.9,
+    "gust_kn": 7.0,
+    "dir_deg": 270.0
   },
   "checks": [],
   "alerts": [],
@@ -23,14 +23,13 @@
       "location": "ocean",
       "station": "Bellambi",
       "observed_kn": 4.9,
-      "forecast_kn": 5.8,
-      "gap_kn": -0.9,
+      "forecast_kn": 5.7,
+      "gap_kn": -0.8,
       "flagged": false
     }
   ],
   "token_expires_at": "2027-07-31 14:00:00 UTC",
   "notes": [
-    "Holfuy fetch failed, lake safety-net check skipped this hour: Holfuy 366: missing key 'wind'",
-    "sunrise/sunset unavailable, alerting on clock hours only: GET https://api.open-meteo.com/v1/forecast failed after 5 attempts: 429 Client Error: Too Many Requests for url: https://api.open-meteo.com/v1/forecast?latitude=-34.53&longitude=150.84&daily=sunrise%2Csunset&timezone=Australia%2FSydney&forecast_days=7"
+    "Holfuy fetch failed, lake safety-net check skipped this hour: Holfuy 366: missing key 'wind'"
   ]
 }
