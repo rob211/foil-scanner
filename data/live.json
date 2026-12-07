@@ -1,26 +1,26 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-07T14:30:56.202514+11:00",
+  "generated_at": "2026-12-07T14:38:30.653781+11:00",
   "obs": {
     "station": "Bellambi",
-    "time": "2026-12-07T14:00:00+11:00",
-    "speed_kn": 31.9,
-    "gust_kn": 38.9,
+    "time": "2026-12-07T14:30:00+11:00",
+    "speed_kn": 30.8,
+    "gust_kn": 37.8,
     "dir_deg": 180.0
   },
   "holfuy": null,
   "port_kembla": {
     "station": "Port Kembla Harbour",
-    "time": "2026-12-07T14:00:00+11:00",
-    "speed_kn": 13.0,
-    "gust_kn": 27.0,
-    "dir_deg": 180.0
+    "time": "2026-12-07T14:30:00+11:00",
+    "speed_kn": 10.3,
+    "gust_kn": 21.1,
+    "dir_deg": 202.5
   },
   "checks": [
     {
-      "foil_key": "south_ocean:2026-12-07:15",
+      "foil_key": "south_ocean:2026-12-07:09",
       "state": "confirmed",
-      "live_line": "32 kn S at 14:00 (Bellambi), forecast 20.4 kn"
+      "live_line": "31 kn S at 14:30 (Bellambi), forecast 22.1 kn"
     }
   ],
   "alerts": [
@@ -28,7 +28,7 @@
       "trigger_id": "lake_oakflats_berkeley",
       "run_name": "Oak Flats to Berkeley",
       "station": "Bellambi",
-      "speed_kn": 31.9,
+      "speed_kn": 30.8,
       "dir_deg": 180.0,
       "threshold_kn": 18.0,
       "detail": "",
@@ -40,15 +40,15 @@
     {
       "location": "ocean",
       "station": "Bellambi",
-      "observed_kn": 31.9,
-      "forecast_kn": 16.9,
-      "gap_kn": 15.0,
+      "observed_kn": 30.8,
+      "forecast_kn": 19.0,
+      "gap_kn": 11.8,
       "flagged": true
     }
   ],
-  "token_expires_at": "2027-07-31 14:00:00 UTC",
+  "token_expires_at": null,
   "notes": [
     "Holfuy fetch failed, lake safety-net check skipped this hour: Holfuy 366: missing key 'wind'",
-    "MODEL BUST (ocean): observed 32 kn vs forecast 17 kn at Bellambi"
+    "MODEL BUST (ocean): observed 31 kn vs forecast 19 kn at Bellambi"
   ]
 }
