@@ -1,41 +1,55 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-07T09:30:52.944632+11:00",
+  "generated_at": "2026-12-07T12:00:57.305354+11:00",
   "obs": {
     "station": "Bellambi",
-    "time": "2026-12-07T09:00:00+11:00",
-    "speed_kn": 17.3,
-    "gust_kn": 21.1,
+    "time": "2026-12-07T11:30:00+11:00",
+    "speed_kn": 30.8,
+    "gust_kn": 38.9,
     "dir_deg": 180.0
   },
   "holfuy": null,
   "port_kembla": {
     "station": "Port Kembla Harbour",
-    "time": "2026-12-07T09:00:00+11:00",
-    "speed_kn": 10.3,
-    "gust_kn": 17.8,
-    "dir_deg": 202.5
+    "time": "2026-12-07T11:30:00+11:00",
+    "speed_kn": 10.8,
+    "gust_kn": 23.8,
+    "dir_deg": 180.0
   },
   "checks": [
     {
-      "foil_key": "south_ocean:2026-12-07:10",
-      "state": "pending",
-      "live_line": "17 kn S at 09:00 (Bellambi)"
+      "foil_key": "south_ocean:2026-12-07:09",
+      "state": "confirmed",
+      "live_line": "31 kn S at 11:30 (Bellambi), forecast 21.0 kn"
     }
   ],
-  "alerts": [],
+  "alerts": [
+    {
+      "trigger_id": "lake_oakflats_berkeley",
+      "run_name": "Oak Flats to Berkeley",
+      "station": "Bellambi",
+      "speed_kn": 30.8,
+      "dir_deg": 180.0,
+      "threshold_kn": 18.0,
+      "detail": "",
+      "foil_key": "live-alert:2026-12-07:lake",
+      "created": false
+    }
+  ],
   "bias": [
     {
       "location": "ocean",
       "station": "Bellambi",
-      "observed_kn": 17.3,
-      "forecast_kn": 16.5,
-      "gap_kn": 0.8,
-      "flagged": false
+      "observed_kn": 30.8,
+      "forecast_kn": 18.8,
+      "gap_kn": 12.0,
+      "flagged": true
     }
   ],
   "token_expires_at": "2027-07-31 14:00:00 UTC",
   "notes": [
-    "Holfuy fetch failed, lake safety-net check skipped this hour: Holfuy 366: missing key 'wind'"
+    "poll gap: 150 min since the last live check (09:30); GitHub shed scheduled runs, live alerts could be that late",
+    "Holfuy fetch failed, lake safety-net check skipped this hour: Holfuy 366: missing key 'wind'",
+    "MODEL BUST (ocean): observed 31 kn vs forecast 19 kn at Bellambi"
   ]
 }
