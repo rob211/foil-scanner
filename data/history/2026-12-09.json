@@ -1,34 +1,34 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-09T21:01:05.892471+11:00",
+  "generated_at": "2026-12-09T23:01:06.275138+11:00",
   "sources": {
     "open_meteo_sun": {
       "ok": true,
-      "fetched_at": "2026-12-09T21:01:06.102136+11:00",
+      "fetched_at": "2026-12-09T23:01:06.450904+11:00",
       "detail": null,
       "error": null
     },
     "open_meteo_wind_lake": {
       "ok": true,
-      "fetched_at": "2026-12-09T21:01:06.196252+11:00",
+      "fetched_at": "2026-12-09T23:01:06.629176+11:00",
       "detail": null,
       "error": null
     },
     "open_meteo_wind_entrance": {
       "ok": true,
-      "fetched_at": "2026-12-09T21:01:06.287848+11:00",
+      "fetched_at": "2026-12-09T23:01:06.806608+11:00",
       "detail": null,
       "error": null
     },
     "open_meteo_wind_ocean": {
       "ok": true,
-      "fetched_at": "2026-12-09T21:01:06.371592+11:00",
+      "fetched_at": "2026-12-09T23:01:06.993616+11:00",
       "detail": null,
       "error": null
     },
     "open_meteo_marine": {
       "ok": true,
-      "fetched_at": "2026-12-09T21:01:06.756290+11:00",
+      "fetched_at": "2026-12-09T23:01:07.490801+11:00",
       "detail": null,
       "error": null
     },
@@ -128,13 +128,13 @@
     },
     {
       "time": "2026-12-09T17:00:00+11:00",
-      "lake": 11.2,
-      "ocean": 11.4
+      "lake": 11.5,
+      "ocean": 11.5
     },
     {
       "time": "2026-12-09T18:00:00+11:00",
-      "lake": 11.3,
-      "ocean": 11.4
+      "lake": 11.6,
+      "ocean": 11.6
     },
     {
       "time": "2026-12-09T19:00:00+11:00",
@@ -153,13 +153,13 @@
     },
     {
       "time": "2026-12-09T22:00:00+11:00",
-      "lake": 4.9,
-      "ocean": 7.3
+      "lake": 4.4,
+      "ocean": 7.0
     },
     {
       "time": "2026-12-09T23:00:00+11:00",
-      "lake": 4.8,
-      "ocean": 7.2
+      "lake": 4.6,
+      "ocean": 7.1
     }
   ],
   "windows": [
@@ -301,11 +301,11 @@
       "start": "2026-12-12T20:00:00+11:00",
       "end": "2026-12-12T21:00:00+11:00",
       "grade": "watch",
-      "peak_median_kn": 3.9,
-      "direction_deg": 30.0,
+      "peak_median_kn": 4.6,
+      "direction_deg": 40.0,
       "models_agreeing": 4,
       "model_values": {
-        "GFS": 2.3,
+        "GFS": 3.6,
         "ECMWF": 2.3,
         "ICON": 5.5,
         "UKMO": 7.5
@@ -390,10 +390,10 @@
       "end": "2026-12-14T21:00:00+11:00",
       "grade": "yellow",
       "peak_median_kn": 11.3,
-      "direction_deg": 178.0,
+      "direction_deg": 195.0,
       "models_agreeing": 4,
       "model_values": {
-        "GFS": 5.9,
+        "GFS": 7.7,
         "ECMWF": 11.6,
         "ICON": 11.0,
         "UKMO": 12.2
