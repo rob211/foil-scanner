@@ -1,34 +1,34 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-12T11:00:52.557120+11:00",
+  "generated_at": "2026-12-12T13:00:43.736978+11:00",
   "sources": {
     "open_meteo_sun": {
       "ok": true,
-      "fetched_at": "2026-12-12T11:00:52.589020+11:00",
+      "fetched_at": "2026-12-12T13:00:43.841764+11:00",
       "detail": null,
       "error": null
     },
     "open_meteo_wind_lake": {
       "ok": true,
-      "fetched_at": "2026-12-12T11:00:52.622925+11:00",
+      "fetched_at": "2026-12-12T13:00:43.926892+11:00",
       "detail": null,
       "error": null
     },
     "open_meteo_wind_entrance": {
       "ok": true,
-      "fetched_at": "2026-12-12T11:00:52.655846+11:00",
+      "fetched_at": "2026-12-12T13:00:44.008558+11:00",
       "detail": null,
       "error": null
     },
     "open_meteo_wind_ocean": {
       "ok": true,
-      "fetched_at": "2026-12-12T11:00:52.688908+11:00",
+      "fetched_at": "2026-12-12T13:00:44.081344+11:00",
       "detail": null,
       "error": null
     },
     "open_meteo_marine": {
       "ok": true,
-      "fetched_at": "2026-12-12T11:00:53.503812+11:00",
+      "fetched_at": "2026-12-12T13:00:44.697893+11:00",
       "detail": null,
       "error": null
     },
@@ -78,8 +78,8 @@
     },
     {
       "time": "2026-12-12T07:00:00+11:00",
-      "lake": 3.3,
-      "ocean": 6.2
+      "lake": 2.8,
+      "ocean": 5.8
     },
     {
       "time": "2026-12-12T08:00:00+11:00",
@@ -88,12 +88,12 @@
     },
     {
       "time": "2026-12-12T09:00:00+11:00",
-      "lake": 3.8,
-      "ocean": 6.5
+      "lake": 3.3,
+      "ocean": 6.2
     },
     {
       "time": "2026-12-12T10:00:00+11:00",
-      "lake": 6.0,
+      "lake": 5.7,
       "ocean": 8.3
     },
     {
@@ -108,12 +108,12 @@
     },
     {
       "time": "2026-12-12T13:00:00+11:00",
-      "lake": 10.0,
-      "ocean": 10.8
+      "lake": 10.1,
+      "ocean": 10.9
     },
     {
       "time": "2026-12-12T14:00:00+11:00",
-      "lake": 9.8,
+      "lake": 9.9,
       "ocean": 10.6
     },
     {
@@ -314,13 +314,14 @@
         "ICON": 11.1
       },
       "title_tags": [
+        "cross swell 0.5 m E",
         "2 of 4 models"
       ],
       "notes": [
         "only 2 of 4 models reached the trigger; the others did not see it"
       ],
-      "swell_m": 0.48,
-      "swell_dir_deg": 136.0,
+      "swell_m": 0.54,
+      "swell_dir_deg": 87.0,
       "high_tide": null,
       "high_tide_m": null,
       "spots": null,
