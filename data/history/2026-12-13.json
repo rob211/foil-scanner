@@ -1,34 +1,34 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-13T11:00:43.046925+11:00",
+  "generated_at": "2026-12-13T13:00:40.490832+11:00",
   "sources": {
     "open_meteo_sun": {
       "ok": true,
-      "fetched_at": "2026-12-13T11:00:43.151854+11:00",
+      "fetched_at": "2026-12-13T13:00:40.581625+11:00",
       "detail": null,
       "error": null
     },
     "open_meteo_wind_lake": {
       "ok": true,
-      "fetched_at": "2026-12-13T11:00:43.226232+11:00",
+      "fetched_at": "2026-12-13T13:00:40.651316+11:00",
       "detail": null,
       "error": null
     },
     "open_meteo_wind_entrance": {
       "ok": true,
-      "fetched_at": "2026-12-13T11:00:43.301727+11:00",
+      "fetched_at": "2026-12-13T13:00:40.720825+11:00",
       "detail": null,
       "error": null
     },
     "open_meteo_wind_ocean": {
       "ok": true,
-      "fetched_at": "2026-12-13T11:00:43.464298+11:00",
+      "fetched_at": "2026-12-13T13:00:40.794096+11:00",
       "detail": null,
       "error": null
     },
     "open_meteo_marine": {
       "ok": true,
-      "fetched_at": "2026-12-13T11:00:44.065634+11:00",
+      "fetched_at": "2026-12-13T13:00:41.173978+11:00",
       "detail": null,
       "error": null
     },
@@ -74,32 +74,32 @@
     {
       "time": "2026-12-13T06:00:00+11:00",
       "lake": 4.1,
-      "ocean": 6.8
+      "ocean": 6.7
     },
     {
       "time": "2026-12-13T07:00:00+11:00",
-      "lake": 3.6,
-      "ocean": 6.5
+      "lake": 3.5,
+      "ocean": 6.4
     },
     {
       "time": "2026-12-13T08:00:00+11:00",
+      "lake": 3.3,
+      "ocean": 6.2
+    },
+    {
+      "time": "2026-12-13T09:00:00+11:00",
       "lake": 3.9,
       "ocean": 6.6
     },
     {
-      "time": "2026-12-13T09:00:00+11:00",
-      "lake": 4.9,
-      "ocean": 7.2
-    },
-    {
       "time": "2026-12-13T10:00:00+11:00",
-      "lake": 5.9,
-      "ocean": 8.0
+      "lake": 5.4,
+      "ocean": 7.6
     },
     {
       "time": "2026-12-13T11:00:00+11:00",
-      "lake": 7.0,
-      "ocean": 8.7
+      "lake": 6.4,
+      "ocean": 8.1
     },
     {
       "time": "2026-12-13T12:00:00+11:00",
@@ -154,12 +154,12 @@
     {
       "time": "2026-12-13T22:00:00+11:00",
       "lake": 5.2,
-      "ocean": 6.8
+      "ocean": 7.0
     },
     {
       "time": "2026-12-13T23:00:00+11:00",
-      "lake": 4.1,
-      "ocean": 6.8
+      "lake": 4.6,
+      "ocean": 7.0
     }
   ],
   "windows": [
