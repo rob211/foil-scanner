@@ -1,34 +1,34 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-16T15:00:47.977602+11:00",
+  "generated_at": "2026-12-16T16:57:39.685237+11:00",
   "sources": {
     "open_meteo_sun": {
       "ok": true,
-      "fetched_at": "2026-12-16T15:00:48.305476+11:00",
+      "fetched_at": "2026-12-16T16:57:39.834570+11:00",
       "detail": null,
       "error": null
     },
     "open_meteo_wind_lake": {
       "ok": true,
-      "fetched_at": "2026-12-16T15:00:49.342922+11:00",
+      "fetched_at": "2026-12-16T16:57:39.973501+11:00",
       "detail": null,
       "error": null
     },
     "open_meteo_wind_entrance": {
       "ok": true,
-      "fetched_at": "2026-12-16T15:00:49.544732+11:00",
+      "fetched_at": "2026-12-16T16:57:40.126754+11:00",
       "detail": null,
       "error": null
     },
     "open_meteo_wind_ocean": {
       "ok": true,
-      "fetched_at": "2026-12-16T15:00:49.792021+11:00",
+      "fetched_at": "2026-12-16T16:57:40.268239+11:00",
       "detail": null,
       "error": null
     },
     "open_meteo_marine": {
       "ok": true,
-      "fetched_at": "2026-12-16T15:00:50.292729+11:00",
+      "fetched_at": "2026-12-16T16:57:40.767160+11:00",
       "detail": null,
       "error": null
     },
@@ -98,13 +98,13 @@
     },
     {
       "time": "2026-12-16T11:00:00+11:00",
-      "lake": 6.1,
-      "ocean": 7.6
+      "lake": 5.8,
+      "ocean": 7.4
     },
     {
       "time": "2026-12-16T12:00:00+11:00",
-      "lake": 7.2,
-      "ocean": 8.8
+      "lake": 6.7,
+      "ocean": 8.6
     },
     {
       "time": "2026-12-16T13:00:00+11:00",
@@ -153,13 +153,13 @@
     },
     {
       "time": "2026-12-16T22:00:00+11:00",
-      "lake": 1.5,
-      "ocean": 5.0
+      "lake": 0.7,
+      "ocean": 4.4
     },
     {
       "time": "2026-12-16T23:00:00+11:00",
-      "lake": 2.2,
-      "ocean": 5.4
+      "lake": 2.0,
+      "ocean": 5.2
     }
   ],
   "windows": [
@@ -258,11 +258,11 @@
       "start": "2026-12-19T13:00:00+11:00",
       "end": "2026-12-19T16:40:00+11:00",
       "grade": "green",
-      "peak_median_kn": 9.1,
-      "direction_deg": 104.0,
+      "peak_median_kn": 9.4,
+      "direction_deg": 102.0,
       "models_agreeing": 4,
       "model_values": {
-        "GFS": 8.7,
+        "GFS": 9.4,
         "ECMWF": 9.4,
         "ICON": 8.4,
         "UKMO": 12.5
@@ -292,11 +292,11 @@
       "start": "2026-12-19T16:40:00+11:00",
       "end": "2026-12-19T18:40:00+11:00",
       "grade": "red",
-      "peak_median_kn": 8.1,
-      "direction_deg": 96.0,
+      "peak_median_kn": 8.3,
+      "direction_deg": 95.0,
       "models_agreeing": 4,
       "model_values": {
-        "GFS": 8.0,
+        "GFS": 8.4,
         "ECMWF": 7.7,
         "ICON": 8.3,
         "UKMO": 10.7
@@ -322,11 +322,11 @@
       "start": "2026-12-20T16:00:00+11:00",
       "end": "2026-12-20T18:00:00+11:00",
       "grade": "watch",
-      "peak_median_kn": 11.5,
+      "peak_median_kn": 11.7,
       "direction_deg": 53.0,
       "models_agreeing": 4,
       "model_values": {
-        "GFS": 12.0,
+        "GFS": 12.5,
         "ECMWF": 8.0,
         "ICON": 12.8,
         "UKMO": 11.0
@@ -356,11 +356,11 @@
       "start": "2026-12-20T18:00:00+11:00",
       "end": "2026-12-20T20:00:00+11:00",
       "grade": "yellow",
-      "peak_median_kn": 11.8,
+      "peak_median_kn": 11.9,
       "direction_deg": 54.0,
       "models_agreeing": 2,
       "model_values": {
-        "GFS": 11.7,
+        "GFS": 11.9,
         "ICON": 11.9
       },
       "title_tags": [
@@ -389,11 +389,11 @@
       "start": "2026-12-21T14:00:00+11:00",
       "end": "2026-12-21T20:00:00+11:00",
       "grade": "yellow",
-      "peak_median_kn": 15.1,
+      "peak_median_kn": 15.2,
       "direction_deg": 63.0,
       "models_agreeing": 2,
       "model_values": {
-        "GFS": 14.2,
+        "GFS": 14.4,
         "ICON": 15.9
       },
       "title_tags": [
@@ -424,10 +424,10 @@
       "end": "2026-12-22T07:03:45+11:00",
       "grade": "yellow",
       "peak_median_kn": 4.3,
-      "direction_deg": 319.0,
+      "direction_deg": 323.0,
       "models_agreeing": 4,
       "model_values": {
-        "GFS": 4.2,
+        "GFS": 4.3,
         "ECMWF": 4.3,
         "ICON": 5.7,
         "UKMO": 2.8
@@ -457,11 +457,11 @@
       "start": "2026-12-22T07:03:45+11:00",
       "end": "2026-12-22T09:03:45+11:00",
       "grade": "yellow",
-      "peak_median_kn": 3.8,
-      "direction_deg": 344.0,
+      "peak_median_kn": 3.9,
+      "direction_deg": 345.0,
       "models_agreeing": 4,
       "model_values": {
-        "GFS": 3.3,
+        "GFS": 3.6,
         "ECMWF": 1.0,
         "ICON": 5.9,
         "UKMO": 4.2
@@ -487,11 +487,11 @@
       "start": "2026-12-22T18:00:00+11:00",
       "end": "2026-12-22T19:41:32.307692+11:00",
       "grade": "yellow",
-      "peak_median_kn": 7.5,
-      "direction_deg": 32.0,
+      "peak_median_kn": 6.9,
+      "direction_deg": 22.0,
       "models_agreeing": 4,
       "model_values": {
-        "GFS": 6.2,
+        "GFS": 4.9,
         "ECMWF": 4.1,
         "ICON": 8.8,
         "UKMO": 14.4
@@ -521,11 +521,11 @@
       "start": "2026-12-22T19:41:32.307692+11:00",
       "end": "2026-12-22T21:00:00+11:00",
       "grade": "red",
-      "peak_median_kn": 6.2,
-      "direction_deg": 24.0,
+      "peak_median_kn": 6.8,
+      "direction_deg": 16.0,
       "models_agreeing": 4,
       "model_values": {
-        "GFS": 4.3,
+        "GFS": 5.7,
         "ECMWF": 1.9,
         "ICON": 8.0,
         "UKMO": 11.0
