@@ -1,45 +1,34 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-17T15:00:56.026636+11:00",
+  "generated_at": "2026-12-17T15:30:51.297327+11:00",
   "obs": {
     "station": "Bellambi",
-    "time": "2026-12-17T14:30:00+11:00",
-    "speed_kn": 23.2,
-    "gust_kn": 27.0,
+    "time": "2026-12-17T15:00:00+11:00",
+    "speed_kn": 21.1,
+    "gust_kn": 24.8,
     "dir_deg": 22.5
   },
   "holfuy": null,
   "port_kembla": {
     "station": "Port Kembla Harbour",
-    "time": "2026-12-17T14:30:00+11:00",
-    "speed_kn": 16.2,
-    "gust_kn": 20.0,
+    "time": "2026-12-17T15:00:00+11:00",
+    "speed_kn": 17.3,
+    "gust_kn": 23.8,
     "dir_deg": 45.0
   },
   "checks": [
     {
-      "foil_key": "ne_ocean:2026-12-17:16",
+      "foil_key": "ne_ocean:2026-12-17:15",
       "state": "confirmed",
-      "live_line": "23 kn NNE at 14:30 (Bellambi), forecast 13.2 kn"
+      "live_line": "21 kn NNE at 15:00 (Bellambi), forecast 13.4 kn"
     }
   ],
   "alerts": [
     {
-      "trigger_id": "lake_ne_rare",
-      "run_name": "Sailing Club to Oak Flats",
-      "station": "Bellambi",
-      "speed_kn": 23.2,
-      "dir_deg": 22.5,
-      "threshold_kn": 22.5,
-      "detail": "",
-      "foil_key": "live-alert:2026-12-17:lake",
-      "created": false
-    },
-    {
       "trigger_id": "entrance_ne",
       "run_name": "Lake Entrance (NE wind)",
       "station": "Bellambi",
-      "speed_kn": 23.2,
+      "speed_kn": 21.1,
       "dir_deg": 22.5,
       "threshold_kn": 16.2,
       "detail": "Run-out gate today: 02:53-04:53, 14:26-16:26.",
@@ -51,15 +40,15 @@
     {
       "location": "ocean",
       "station": "Bellambi",
-      "observed_kn": 23.2,
-      "forecast_kn": 12.7,
-      "gap_kn": 10.5,
+      "observed_kn": 21.1,
+      "forecast_kn": 12.8,
+      "gap_kn": 8.3,
       "flagged": true
     }
   ],
   "token_expires_at": "2027-07-31 14:00:00 UTC",
   "notes": [
     "Holfuy fetch failed, lake safety-net check skipped this hour: Holfuy 366: missing key 'wind'",
-    "MODEL BUST (ocean): observed 23 kn vs forecast 13 kn at Bellambi"
+    "MODEL BUST (ocean): observed 21 kn vs forecast 13 kn at Bellambi"
   ]
 }
