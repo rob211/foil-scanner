@@ -1,34 +1,34 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-18T00:09:06.452626+11:00",
+  "generated_at": "2026-12-18T01:00:48.493472+11:00",
   "sources": {
     "open_meteo_sun": {
       "ok": true,
-      "fetched_at": "2026-12-18T00:09:06.550209+11:00",
+      "fetched_at": "2026-12-18T01:00:48.602533+11:00",
       "detail": null,
       "error": null
     },
     "open_meteo_wind_lake": {
       "ok": true,
-      "fetched_at": "2026-12-18T00:09:06.635787+11:00",
+      "fetched_at": "2026-12-18T01:00:48.720835+11:00",
       "detail": null,
       "error": null
     },
     "open_meteo_wind_entrance": {
       "ok": true,
-      "fetched_at": "2026-12-18T00:09:06.731616+11:00",
+      "fetched_at": "2026-12-18T01:00:48.859250+11:00",
       "detail": null,
       "error": null
     },
     "open_meteo_wind_ocean": {
       "ok": true,
-      "fetched_at": "2026-12-18T00:09:06.832624+11:00",
+      "fetched_at": "2026-12-18T01:00:48.985376+11:00",
       "detail": null,
       "error": null
     },
     "open_meteo_marine": {
       "ok": true,
-      "fetched_at": "2026-12-18T00:09:07.235886+11:00",
+      "fetched_at": "2026-12-18T01:00:49.455746+11:00",
       "detail": null,
       "error": null
     },
@@ -43,13 +43,13 @@
   "expected_today": [
     {
       "time": "2026-12-18T00:00:00+11:00",
-      "lake": 13.9,
-      "ocean": 13.5
+      "lake": 14.6,
+      "ocean": 14.4
     },
     {
       "time": "2026-12-18T01:00:00+11:00",
-      "lake": 16.2,
-      "ocean": 15.2
+      "lake": 17.2,
+      "ocean": 15.8
     },
     {
       "time": "2026-12-18T02:00:00+11:00",
@@ -63,8 +63,8 @@
     },
     {
       "time": "2026-12-18T04:00:00+11:00",
-      "lake": 15.0,
-      "ocean": 14.2
+      "lake": 14.9,
+      "ocean": 14.0
     },
     {
       "time": "2026-12-18T05:00:00+11:00",
@@ -73,58 +73,58 @@
     },
     {
       "time": "2026-12-18T06:00:00+11:00",
-      "lake": 13.3,
-      "ocean": 13.1
+      "lake": 13.7,
+      "ocean": 13.4
     },
     {
       "time": "2026-12-18T07:00:00+11:00",
-      "lake": 14.1,
-      "ocean": 13.7
+      "lake": 14.2,
+      "ocean": 13.6
     },
     {
       "time": "2026-12-18T08:00:00+11:00",
+      "lake": 14.6,
+      "ocean": 13.9
+    },
+    {
+      "time": "2026-12-18T09:00:00+11:00",
+      "lake": 14.1,
+      "ocean": 13.6
+    },
+    {
+      "time": "2026-12-18T10:00:00+11:00",
+      "lake": 14.3,
+      "ocean": 13.8
+    },
+    {
+      "time": "2026-12-18T11:00:00+11:00",
+      "lake": 14.6,
+      "ocean": 14.0
+    },
+    {
+      "time": "2026-12-18T12:00:00+11:00",
       "lake": 14.9,
       "ocean": 14.1
     },
     {
-      "time": "2026-12-18T09:00:00+11:00",
-      "lake": 14.8,
-      "ocean": 13.9
-    },
-    {
-      "time": "2026-12-18T10:00:00+11:00",
-      "lake": 15.3,
-      "ocean": 14.1
-    },
-    {
-      "time": "2026-12-18T11:00:00+11:00",
-      "lake": 15.2,
-      "ocean": 14.2
-    },
-    {
-      "time": "2026-12-18T12:00:00+11:00",
-      "lake": 15.0,
-      "ocean": 14.2
-    },
-    {
       "time": "2026-12-18T13:00:00+11:00",
-      "lake": 14.4,
-      "ocean": 13.9
+      "lake": 14.8,
+      "ocean": 14.0
     },
     {
       "time": "2026-12-18T14:00:00+11:00",
-      "lake": 13.4,
-      "ocean": 13.4
+      "lake": 13.7,
+      "ocean": 13.6
     },
     {
       "time": "2026-12-18T15:00:00+11:00",
-      "lake": 13.0,
-      "ocean": 12.9
+      "lake": 13.8,
+      "ocean": 13.4
     },
     {
       "time": "2026-12-18T16:00:00+11:00",
-      "lake": 13.5,
-      "ocean": 13.2
+      "lake": 13.8,
+      "ocean": 13.3
     },
     {
       "time": "2026-12-18T17:00:00+11:00",
@@ -133,32 +133,32 @@
     },
     {
       "time": "2026-12-18T18:00:00+11:00",
-      "lake": 11.5,
-      "ocean": 12.1
+      "lake": 11.7,
+      "ocean": 11.9
     },
     {
       "time": "2026-12-18T19:00:00+11:00",
-      "lake": 10.5,
-      "ocean": 11.4
+      "lake": 11.1,
+      "ocean": 11.8
     },
     {
       "time": "2026-12-18T20:00:00+11:00",
-      "lake": 11.2,
+      "lake": 11.3,
       "ocean": 11.7
     },
     {
       "time": "2026-12-18T21:00:00+11:00",
-      "lake": 10.5,
-      "ocean": 11.6
+      "lake": 11.1,
+      "ocean": 11.7
     },
     {
       "time": "2026-12-18T22:00:00+11:00",
-      "lake": 9.1,
-      "ocean": 10.7
+      "lake": 9.9,
+      "ocean": 10.9
     },
     {
       "time": "2026-12-18T23:00:00+11:00",
-      "lake": 8.2,
+      "lake": 8.7,
       "ocean": 10.3
     }
   ],
@@ -170,12 +170,11 @@
       "start": "2026-12-18T06:00:00+11:00",
       "end": "2026-12-18T10:00:00+11:00",
       "grade": "watch",
-      "peak_median_kn": 17.1,
+      "peak_median_kn": 17.5,
       "direction_deg": 170.0,
-      "models_agreeing": 2,
+      "models_agreeing": 1,
       "model_values": {
-        "ICON": 17.5,
-        "UKMO": 16.7
+        "ICON": 17.5
       },
       "title_tags": [],
       "notes": [],
@@ -184,7 +183,7 @@
       "high_tide": null,
       "high_tide_m": null,
       "spots": null,
-      "watch": "17 kn, needs 18",
+      "watch": "1 of 4 models only (needs 2)",
       "tide_state": null,
       "confidence": "normal",
       "live_status": "pending",
@@ -195,7 +194,7 @@
       "trigger_id": "south_ocean",
       "run_name": "South runs",
       "date": "2026-12-18",
-      "start": "2026-12-18T06:00:00+11:00",
+      "start": "2026-12-18T08:00:00+11:00",
       "end": "2026-12-18T15:00:00+11:00",
       "grade": "watch",
       "peak_median_kn": 16.3,
@@ -216,7 +215,7 @@
       "confidence": "normal",
       "live_status": "pending",
       "event_id": null,
-      "foil_key": "south_ocean:2026-12-18:06"
+      "foil_key": "south_ocean:2026-12-18:08"
     },
     {
       "trigger_id": "ne_ocean",
@@ -320,12 +319,12 @@
       "start": "2026-12-22T06:00:00+11:00",
       "end": "2026-12-22T08:00:00+11:00",
       "grade": "watch",
-      "peak_median_kn": 4.7,
-      "direction_deg": 319.0,
+      "peak_median_kn": 5.1,
+      "direction_deg": 318.0,
       "models_agreeing": 4,
       "model_values": {
         "GFS": 4.8,
-        "ECMWF": 4.6,
+        "ECMWF": 5.4,
         "ICON": 5.5,
         "UKMO": 2.3
       },
@@ -389,11 +388,11 @@
       "end": "2026-12-22T19:46:09.230769+11:00",
       "grade": "yellow",
       "peak_median_kn": 7.0,
-      "direction_deg": 35.0,
+      "direction_deg": 37.0,
       "models_agreeing": 4,
       "model_values": {
         "GFS": 6.1,
-        "ECMWF": 2.3,
+        "ECMWF": 2.9,
         "ICON": 7.8,
         "UKMO": 9.3
       },
@@ -423,11 +422,11 @@
       "end": "2026-12-22T21:00:00+11:00",
       "grade": "green",
       "peak_median_kn": 6.4,
-      "direction_deg": 14.0,
+      "direction_deg": 22.0,
       "models_agreeing": 4,
       "model_values": {
         "GFS": 6.1,
-        "ECMWF": 0.9,
+        "ECMWF": 1.4,
         "ICON": 6.7,
         "UKMO": 7.4
       },
@@ -453,11 +452,11 @@
       "end": "2026-12-23T07:56:28.235294+11:00",
       "grade": "green",
       "peak_median_kn": 4.8,
-      "direction_deg": 306.0,
+      "direction_deg": 305.0,
       "models_agreeing": 4,
       "model_values": {
         "GFS": 4.2,
-        "ECMWF": 7.1,
+        "ECMWF": 6.1,
         "ICON": 5.4,
         "UKMO": 1.4
       },
@@ -487,11 +486,11 @@
       "end": "2026-12-23T09:56:28.235294+11:00",
       "grade": "red",
       "peak_median_kn": 3.0,
-      "direction_deg": 306.0,
+      "direction_deg": 308.0,
       "models_agreeing": 4,
       "model_values": {
         "GFS": 3.3,
-        "ECMWF": 10.7,
+        "ECMWF": 6.5,
         "ICON": 2.6,
         "UKMO": 2.5
       },
@@ -513,14 +512,14 @@
       "trigger_id": "entrance_reverse",
       "run_name": "Entrance reverse run (Boronia Ave)",
       "date": "2026-12-23",
-      "start": "2026-12-23T10:00:00+11:00",
-      "end": "2026-12-23T13:00:00+11:00",
+      "start": "2026-12-23T14:00:00+11:00",
+      "end": "2026-12-23T15:00:00+11:00",
       "grade": "watch",
-      "peak_median_kn": 19.4,
-      "direction_deg": 286.0,
+      "peak_median_kn": 16.8,
+      "direction_deg": 280.0,
       "models_agreeing": 1,
       "model_values": {
-        "ECMWF": 19.4
+        "ECMWF": 16.8
       },
       "title_tags": [],
       "notes": [],
@@ -534,20 +533,20 @@
       "confidence": "low (long range)",
       "live_status": "pending",
       "event_id": null,
-      "foil_key": "entrance_reverse:2026-12-23:10"
+      "foil_key": "entrance_reverse:2026-12-23:14"
     },
     {
       "trigger_id": "lake_west",
       "run_name": "Kanahooka / Berkeley",
       "date": "2026-12-23",
-      "start": "2026-12-23T12:00:00+11:00",
-      "end": "2026-12-23T14:00:00+11:00",
+      "start": "2026-12-23T14:00:00+11:00",
+      "end": "2026-12-23T16:00:00+11:00",
       "grade": "watch",
-      "peak_median_kn": 18.7,
-      "direction_deg": 285.0,
+      "peak_median_kn": 16.8,
+      "direction_deg": 280.0,
       "models_agreeing": 1,
       "model_values": {
-        "ECMWF": 18.7
+        "ECMWF": 16.8
       },
       "title_tags": [],
       "notes": [],
@@ -561,7 +560,7 @@
       "confidence": "low (long range)",
       "live_status": "pending",
       "event_id": null,
-      "foil_key": "lake_west:2026-12-23:12"
+      "foil_key": "lake_west:2026-12-23:14"
     },
     {
       "trigger_id": "south_ocean",
@@ -597,12 +596,12 @@
       "start": "2026-12-23T14:48:45+11:00",
       "end": "2026-12-23T21:00:00+11:00",
       "grade": "green",
-      "peak_median_kn": 11.7,
-      "direction_deg": 52.0,
+      "peak_median_kn": 14.1,
+      "direction_deg": 54.0,
       "models_agreeing": 4,
       "model_values": {
         "GFS": 7.4,
-        "ECMWF": 11.0,
+        "ECMWF": 15.8,
         "ICON": 19.9,
         "UKMO": 12.5
       },
@@ -714,14 +713,6 @@
       "end": "2026-12-24T13:00:00+11:00",
       "reason": "single_model",
       "detail": "only ['icon_seamless'] sees it"
-    },
-    {
-      "trigger_id": "lake_west",
-      "date": "2026-12-23",
-      "start": "2026-12-23T12:00:00+11:00",
-      "end": "2026-12-23T13:00:00+11:00",
-      "reason": "single_model",
-      "detail": "only ['ecmwf_ifs025'] sees it"
     },
     {
       "trigger_id": "entrance_ne",
