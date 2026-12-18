@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-19T01:01:02.252644+11:00",
+  "generated_at": "2026-12-19T01:06:28.503607+11:00",
   "obs": {
     "station": "Bellambi",
     "time": "2026-12-19T00:30:00+11:00",
@@ -23,15 +23,13 @@
       "location": "ocean",
       "station": "Bellambi",
       "observed_kn": 10.3,
-      "forecast_kn": null,
-      "gap_kn": null,
-      "flagged": null,
-      "reason": "expectation is from 2026-12-18, not 2026-12-19"
+      "forecast_kn": 9.4,
+      "gap_kn": 0.9,
+      "flagged": false
     }
   ],
-  "token_expires_at": "2027-07-31 14:00:00 UTC",
+  "token_expires_at": null,
   "notes": [
-    "Holfuy fetch failed, lake safety-net check skipped this hour: Holfuy 366: missing key 'wind'",
-    "model bias not checked: expectation is from 2026-12-18, not 2026-12-19"
+    "Holfuy fetch failed, lake safety-net check skipped this hour: Holfuy 366: missing key 'wind'"
   ]
 }
