@@ -1,0 +1,1037 @@
+{
+  "schema_version": 2,
+  "generated_at": "2026-12-21T01:00:55.316011+11:00",
+  "sources": {
+    "open_meteo_sun": {
+      "ok": true,
+      "fetched_at": "2026-12-21T01:00:55.448526+11:00",
+      "detail": null,
+      "error": null
+    },
+    "open_meteo_wind_lake": {
+      "ok": true,
+      "fetched_at": "2026-12-21T01:00:55.583072+11:00",
+      "detail": null,
+      "error": null
+    },
+    "open_meteo_wind_entrance": {
+      "ok": true,
+      "fetched_at": "2026-12-21T01:00:55.695520+11:00",
+      "detail": null,
+      "error": null
+    },
+    "open_meteo_wind_ocean": {
+      "ok": true,
+      "fetched_at": "2026-12-21T01:00:55.821472+11:00",
+      "detail": null,
+      "error": null
+    },
+    "open_meteo_marine": {
+      "ok": true,
+      "fetched_at": "2026-12-21T01:00:56.270214+11:00",
+      "detail": null,
+      "error": null
+    },
+    "entrance_grid": {
+      "ok": true,
+      "fetched_at": null,
+      "detail": "entrance forecast identical to lake: same model grid cell, no entrance-specific signal",
+      "error": null
+    }
+  },
+  "heartbeat_max_age_h": 8.0,
+  "expected_today": [
+    {
+      "time": "2026-12-21T00:00:00+11:00",
+      "lake": 5.9,
+      "ocean": 7.9
+    },
+    {
+      "time": "2026-12-21T01:00:00+11:00",
+      "lake": 5.9,
+      "ocean": 7.8
+    },
+    {
+      "time": "2026-12-21T02:00:00+11:00",
+      "lake": 5.7,
+      "ocean": 7.8
+    },
+    {
+      "time": "2026-12-21T03:00:00+11:00",
+      "lake": 5.4,
+      "ocean": 7.5
+    },
+    {
+      "time": "2026-12-21T04:00:00+11:00",
+      "lake": 5.3,
+      "ocean": 7.5
+    },
+    {
+      "time": "2026-12-21T05:00:00+11:00",
+      "lake": 5.6,
+      "ocean": 7.8
+    },
+    {
+      "time": "2026-12-21T06:00:00+11:00",
+      "lake": 5.4,
+      "ocean": 7.6
+    },
+    {
+      "time": "2026-12-21T07:00:00+11:00",
+      "lake": 4.8,
+      "ocean": 7.2
+    },
+    {
+      "time": "2026-12-21T08:00:00+11:00",
+      "lake": 5.3,
+      "ocean": 7.5
+    },
+    {
+      "time": "2026-12-21T09:00:00+11:00",
+      "lake": 6.7,
+      "ocean": 8.5
+    },
+    {
+      "time": "2026-12-21T10:00:00+11:00",
+      "lake": 8.8,
+      "ocean": 9.9
+    },
+    {
+      "time": "2026-12-21T11:00:00+11:00",
+      "lake": 9.6,
+      "ocean": 10.2
+    },
+    {
+      "time": "2026-12-21T12:00:00+11:00",
+      "lake": 12.2,
+      "ocean": 11.5
+    },
+    {
+      "time": "2026-12-21T13:00:00+11:00",
+      "lake": 13.9,
+      "ocean": 12.8
+    },
+    {
+      "time": "2026-12-21T14:00:00+11:00",
+      "lake": 15.3,
+      "ocean": 14.0
+    },
+    {
+      "time": "2026-12-21T15:00:00+11:00",
+      "lake": 15.6,
+      "ocean": 14.1
+    },
+    {
+      "time": "2026-12-21T16:00:00+11:00",
+      "lake": 15.0,
+      "ocean": 13.8
+    },
+    {
+      "time": "2026-12-21T17:00:00+11:00",
+      "lake": 13.9,
+      "ocean": 13.3
+    },
+    {
+      "time": "2026-12-21T18:00:00+11:00",
+      "lake": 12.3,
+      "ocean": 12.3
+    },
+    {
+      "time": "2026-12-21T19:00:00+11:00",
+      "lake": 10.2,
+      "ocean": 10.9
+    },
+    {
+      "time": "2026-12-21T20:00:00+11:00",
+      "lake": 7.4,
+      "ocean": 9.0
+    },
+    {
+      "time": "2026-12-21T21:00:00+11:00",
+      "lake": 5.8,
+      "ocean": 7.8
+    },
+    {
+      "time": "2026-12-21T22:00:00+11:00",
+      "lake": 4.1,
+      "ocean": 6.7
+    },
+    {
+      "time": "2026-12-21T23:00:00+11:00",
+      "lake": 3.9,
+      "ocean": 6.6
+    }
+  ],
+  "windows": [
+    {
+      "trigger_id": "ne_ocean",
+      "run_name": "NE run (Easty / South Beach / Sandon)",
+      "date": "2026-12-21",
+      "start": "2026-12-21T15:00:00+11:00",
+      "end": "2026-12-21T20:00:00+11:00",
+      "grade": "yellow",
+      "peak_median_kn": 14.2,
+      "direction_deg": 51.0,
+      "models_agreeing": 2,
+      "model_values": {
+        "ICON": 14.7,
+        "UKMO": 13.6
+      },
+      "title_tags": [
+        "cross swell 0.5 m ESE",
+        "2 of 4 models"
+      ],
+      "notes": [
+        "only 2 of 4 models reached the trigger; the others did not see it"
+      ],
+      "swell_m": 0.52,
+      "swell_dir_deg": 115.0,
+      "high_tide": null,
+      "high_tide_m": null,
+      "spots": null,
+      "watch": null,
+      "tide_state": null,
+      "confidence": "normal",
+      "live_status": "pending",
+      "event_id": "b5sthnie724d7t8fr56g5v3acc",
+      "foil_key": "ne_ocean:2026-12-21:15"
+    },
+    {
+      "trigger_id": "entrance_swell",
+      "run_name": "Lake Entrance (swell)",
+      "date": "2026-12-22",
+      "start": "2026-12-22T06:00:00+11:00",
+      "end": "2026-12-22T07:03:45+11:00",
+      "grade": "watch",
+      "peak_median_kn": 5.1,
+      "direction_deg": 303.0,
+      "models_agreeing": 4,
+      "model_values": {
+        "GFS": 4.6,
+        "ECMWF": 5.5,
+        "ICON": 5.7,
+        "UKMO": 1.7
+      },
+      "title_tags": [
+        "off-tide"
+      ],
+      "notes": [
+        "runnable but not the preferred run-out (high tide to +2 h)"
+      ],
+      "swell_m": 0.76,
+      "swell_dir_deg": 64.0,
+      "high_tide": "2026-12-22T07:03:45+11:00",
+      "high_tide_m": 1.85,
+      "spots": null,
+      "watch": "off tide",
+      "tide_state": "workable",
+      "confidence": "normal",
+      "live_status": "pending",
+      "event_id": null,
+      "foil_key": "entrance_swell:2026-12-22:06"
+    },
+    {
+      "trigger_id": "entrance_swell",
+      "run_name": "Lake Entrance (swell)",
+      "date": "2026-12-22",
+      "start": "2026-12-22T07:03:45+11:00",
+      "end": "2026-12-22T09:00:00+11:00",
+      "grade": "yellow",
+      "peak_median_kn": 3.9,
+      "direction_deg": 337.0,
+      "models_agreeing": 4,
+      "model_values": {
+        "GFS": 3.5,
+        "ECMWF": 4.3,
+        "ICON": 6.2,
+        "UKMO": 3.0
+      },
+      "title_tags": [],
+      "notes": [],
+      "swell_m": 0.76,
+      "swell_dir_deg": 63.0,
+      "high_tide": "2026-12-22T07:03:45+11:00",
+      "high_tide_m": 1.85,
+      "spots": null,
+      "watch": null,
+      "tide_state": "preferred",
+      "confidence": "normal",
+      "live_status": "pending",
+      "event_id": "b756ia3pee9lrk0d71e9q6c5j8",
+      "foil_key": "entrance_swell:2026-12-22:07"
+    },
+    {
+      "trigger_id": "entrance_ne",
+      "run_name": "Lake Entrance (NE wind)",
+      "date": "2026-12-22",
+      "start": "2026-12-22T14:00:00+11:00",
+      "end": "2026-12-22T16:00:00+11:00",
+      "grade": "watch",
+      "peak_median_kn": 16.4,
+      "direction_deg": 49.0,
+      "models_agreeing": 3,
+      "model_values": {
+        "GFS": 16.4,
+        "ICON": 16.4,
+        "UKMO": 16.4
+      },
+      "title_tags": [
+        "off-tide"
+      ],
+      "notes": [
+        "runnable but not the preferred run-out (high tide to +2 h)"
+      ],
+      "swell_m": null,
+      "swell_dir_deg": null,
+      "high_tide": "2026-12-22T19:46:09.230769+11:00",
+      "high_tide_m": 1.37,
+      "spots": null,
+      "watch": "off tide",
+      "tide_state": "workable",
+      "confidence": "normal",
+      "live_status": "pending",
+      "event_id": null,
+      "foil_key": "entrance_ne:2026-12-22:14"
+    },
+    {
+      "trigger_id": "ne_ocean",
+      "run_name": "NE run (Easty / South Beach / Sandon)",
+      "date": "2026-12-22",
+      "start": "2026-12-22T14:00:00+11:00",
+      "end": "2026-12-22T21:00:00+11:00",
+      "grade": "yellow",
+      "peak_median_kn": 15.2,
+      "direction_deg": 63.0,
+      "models_agreeing": 2,
+      "model_values": {
+        "GFS": 15.2,
+        "ICON": 15.2
+      },
+      "title_tags": [
+        "off-angle ENE",
+        "cross swell 0.5 m E",
+        "2 of 4 models"
+      ],
+      "notes": [
+        "only 2 of 4 models reached the trigger; the others did not see it"
+      ],
+      "swell_m": 0.52,
+      "swell_dir_deg": 89.0,
+      "high_tide": null,
+      "high_tide_m": null,
+      "spots": null,
+      "watch": null,
+      "tide_state": null,
+      "confidence": "normal",
+      "live_status": "pending",
+      "event_id": "hp3rmbt8gi63o6mcbjrl9olfv8",
+      "foil_key": "ne_ocean:2026-12-22:14"
+    },
+    {
+      "trigger_id": "entrance_swell",
+      "run_name": "Lake Entrance (swell)",
+      "date": "2026-12-22",
+      "start": "2026-12-22T18:00:00+11:00",
+      "end": "2026-12-22T19:46:09.230769+11:00",
+      "grade": "yellow",
+      "peak_median_kn": 11.4,
+      "direction_deg": 35.0,
+      "models_agreeing": 4,
+      "model_values": {
+        "GFS": 11.2,
+        "ECMWF": 4.3,
+        "ICON": 13.0,
+        "UKMO": 11.6
+      },
+      "title_tags": [
+        "off-tide"
+      ],
+      "notes": [
+        "runnable but not the preferred run-out (high tide to +2 h)"
+      ],
+      "swell_m": 0.88,
+      "swell_dir_deg": 70.0,
+      "high_tide": "2026-12-22T19:46:09.230769+11:00",
+      "high_tide_m": 1.37,
+      "spots": null,
+      "watch": null,
+      "tide_state": "workable",
+      "confidence": "normal",
+      "live_status": "pending",
+      "event_id": "n51mm442uv3nrmh7qrc7hr87cs",
+      "foil_key": "entrance_swell:2026-12-22:18"
+    },
+    {
+      "trigger_id": "entrance_swell",
+      "run_name": "Lake Entrance (swell)",
+      "date": "2026-12-22",
+      "start": "2026-12-22T19:46:09.230769+11:00",
+      "end": "2026-12-22T21:00:00+11:00",
+      "grade": "green",
+      "peak_median_kn": 8.9,
+      "direction_deg": 21.0,
+      "models_agreeing": 4,
+      "model_values": {
+        "GFS": 8.3,
+        "ECMWF": 2.6,
+        "ICON": 10.4,
+        "UKMO": 9.6
+      },
+      "title_tags": [],
+      "notes": [],
+      "swell_m": 0.98,
+      "swell_dir_deg": 70.0,
+      "high_tide": "2026-12-22T19:46:09.230769+11:00",
+      "high_tide_m": 1.37,
+      "spots": null,
+      "watch": null,
+      "tide_state": "preferred",
+      "confidence": "normal",
+      "live_status": "pending",
+      "event_id": "lkrav8gpcg79gd5aa73if1p6e8",
+      "foil_key": "entrance_swell:2026-12-22:19"
+    },
+    {
+      "trigger_id": "entrance_swell",
+      "run_name": "Lake Entrance (swell)",
+      "date": "2026-12-23",
+      "start": "2026-12-23T06:00:00+11:00",
+      "end": "2026-12-23T07:53:20+11:00",
+      "grade": "green",
+      "peak_median_kn": 5.5,
+      "direction_deg": 309.0,
+      "models_agreeing": 4,
+      "model_values": {
+        "GFS": 4.8,
+        "ECMWF": 7.5,
+        "ICON": 6.2,
+        "UKMO": 2.5
+      },
+      "title_tags": [
+        "off-tide"
+      ],
+      "notes": [
+        "runnable but not the preferred run-out (high tide to +2 h)"
+      ],
+      "swell_m": 1.2,
+      "swell_dir_deg": 64.0,
+      "high_tide": "2026-12-23T07:53:20+11:00",
+      "high_tide_m": 2.0,
+      "spots": null,
+      "watch": null,
+      "tide_state": "workable",
+      "confidence": "normal",
+      "live_status": "pending",
+      "event_id": "uveoin76a1ctf7knnmse5d668g",
+      "foil_key": "entrance_swell:2026-12-23:06"
+    },
+    {
+      "trigger_id": "entrance_swell",
+      "run_name": "Lake Entrance (swell)",
+      "date": "2026-12-23",
+      "start": "2026-12-23T07:53:20+11:00",
+      "end": "2026-12-23T09:53:20+11:00",
+      "grade": "red",
+      "peak_median_kn": 5.0,
+      "direction_deg": 342.0,
+      "models_agreeing": 4,
+      "model_values": {
+        "GFS": 3.8,
+        "ECMWF": 8.3,
+        "ICON": 6.2,
+        "UKMO": 3.0
+      },
+      "title_tags": [],
+      "notes": [],
+      "swell_m": 1.16,
+      "swell_dir_deg": 63.0,
+      "high_tide": "2026-12-23T07:53:20+11:00",
+      "high_tide_m": 2.0,
+      "spots": null,
+      "watch": null,
+      "tide_state": "preferred",
+      "confidence": "normal",
+      "live_status": "pending",
+      "event_id": "hbkm3k75vngcakdcu4v12j9imk",
+      "foil_key": "entrance_swell:2026-12-23:07"
+    },
+    {
+      "trigger_id": "entrance_swell",
+      "run_name": "Lake Entrance (swell)",
+      "date": "2026-12-23",
+      "start": "2026-12-23T14:45:00+11:00",
+      "end": "2026-12-23T21:00:00+11:00",
+      "grade": "green",
+      "peak_median_kn": 11.0,
+      "direction_deg": 311.0,
+      "models_agreeing": 4,
+      "model_values": {
+        "GFS": 12.3,
+        "ECMWF": 8.4,
+        "ICON": 9.7,
+        "UKMO": 15.8
+      },
+      "title_tags": [
+        "off-tide"
+      ],
+      "notes": [
+        "runnable but not the preferred run-out (high tide to +2 h)"
+      ],
+      "swell_m": 1.3,
+      "swell_dir_deg": 54.0,
+      "high_tide": "2026-12-23T20:47:08.571429+11:00",
+      "high_tide_m": 1.46,
+      "spots": null,
+      "watch": null,
+      "tide_state": "workable",
+      "confidence": "normal",
+      "live_status": "pending",
+      "event_id": "5uo48kcihesg1o33dqie0eb5l0",
+      "foil_key": "entrance_swell:2026-12-23:14"
+    },
+    {
+      "trigger_id": "lake_west",
+      "run_name": "Kanahooka / Berkeley",
+      "date": "2026-12-24",
+      "start": "2026-12-24T07:00:00+11:00",
+      "end": "2026-12-24T13:00:00+11:00",
+      "grade": "watch",
+      "peak_median_kn": 19.9,
+      "direction_deg": 252.0,
+      "models_agreeing": 1,
+      "model_values": {
+        "ICON": 19.9
+      },
+      "title_tags": [],
+      "notes": [],
+      "swell_m": null,
+      "swell_dir_deg": null,
+      "high_tide": null,
+      "high_tide_m": null,
+      "spots": null,
+      "watch": "1 of 4 models only (needs 2)",
+      "tide_state": null,
+      "confidence": "normal",
+      "live_status": "pending",
+      "event_id": null,
+      "foil_key": "lake_west:2026-12-24:07"
+    },
+    {
+      "trigger_id": "lake_oakflats_berkeley",
+      "run_name": "Oak Flats to Berkeley",
+      "date": "2026-12-24",
+      "start": "2026-12-24T12:00:00+11:00",
+      "end": "2026-12-24T17:00:00+11:00",
+      "grade": "watch",
+      "peak_median_kn": 21.2,
+      "direction_deg": 195.0,
+      "models_agreeing": 1,
+      "model_values": {
+        "ICON": 21.2
+      },
+      "title_tags": [],
+      "notes": [],
+      "swell_m": null,
+      "swell_dir_deg": null,
+      "high_tide": null,
+      "high_tide_m": null,
+      "spots": null,
+      "watch": "1 of 4 models only (needs 2)",
+      "tide_state": null,
+      "confidence": "normal",
+      "live_status": "pending",
+      "event_id": null,
+      "foil_key": "lake_oakflats_berkeley:2026-12-24:12"
+    },
+    {
+      "trigger_id": "south_ocean",
+      "run_name": "South runs",
+      "date": "2026-12-24",
+      "start": "2026-12-24T14:00:00+11:00",
+      "end": "2026-12-24T17:00:00+11:00",
+      "grade": "watch",
+      "peak_median_kn": 18.5,
+      "direction_deg": 205.0,
+      "models_agreeing": 1,
+      "model_values": {
+        "ICON": 18.5
+      },
+      "title_tags": [],
+      "notes": [],
+      "swell_m": null,
+      "swell_dir_deg": null,
+      "high_tide": null,
+      "high_tide_m": null,
+      "spots": null,
+      "watch": "1 of 4 models only (needs 2)",
+      "tide_state": null,
+      "confidence": "normal",
+      "live_status": "pending",
+      "event_id": null,
+      "foil_key": "south_ocean:2026-12-24:14"
+    },
+    {
+      "trigger_id": "lake_oakflats_berkeley",
+      "run_name": "Oak Flats to Berkeley",
+      "date": "2026-12-24",
+      "start": "2026-12-24T20:00:00+11:00",
+      "end": "2026-12-24T21:00:00+11:00",
+      "grade": "watch",
+      "peak_median_kn": 15.8,
+      "direction_deg": 201.0,
+      "models_agreeing": 1,
+      "model_values": {
+        "ICON": 15.8
+      },
+      "title_tags": [],
+      "notes": [],
+      "swell_m": null,
+      "swell_dir_deg": null,
+      "high_tide": null,
+      "high_tide_m": null,
+      "spots": null,
+      "watch": "1 of 4 models only (needs 2)",
+      "tide_state": null,
+      "confidence": "normal",
+      "live_status": "pending",
+      "event_id": null,
+      "foil_key": "lake_oakflats_berkeley:2026-12-24:20"
+    },
+    {
+      "trigger_id": "south_ocean",
+      "run_name": "South runs",
+      "date": "2026-12-24",
+      "start": "2026-12-24T20:00:00+11:00",
+      "end": "2026-12-24T21:00:00+11:00",
+      "grade": "watch",
+      "peak_median_kn": 15.8,
+      "direction_deg": 166.0,
+      "models_agreeing": 1,
+      "model_values": {
+        "UKMO": 15.8
+      },
+      "title_tags": [],
+      "notes": [],
+      "swell_m": null,
+      "swell_dir_deg": null,
+      "high_tide": null,
+      "high_tide_m": null,
+      "spots": null,
+      "watch": "1 of 4 models only (needs 2)",
+      "tide_state": null,
+      "confidence": "normal",
+      "live_status": "pending",
+      "event_id": null,
+      "foil_key": "south_ocean:2026-12-24:20"
+    },
+    {
+      "trigger_id": "hill60_swell",
+      "run_name": "Hill 60 swell run",
+      "date": "2026-12-25",
+      "start": "2026-12-25T06:00:00+11:00",
+      "end": "2026-12-25T10:00:00+11:00",
+      "grade": "green",
+      "peak_median_kn": 0.0,
+      "direction_deg": 155.0,
+      "models_agreeing": 0,
+      "model_values": {},
+      "title_tags": [],
+      "notes": [
+        "swell event, wind not required"
+      ],
+      "swell_m": 2.02,
+      "swell_dir_deg": 155.0,
+      "high_tide": null,
+      "high_tide_m": null,
+      "spots": null,
+      "watch": null,
+      "tide_state": null,
+      "confidence": "low (long range)",
+      "live_status": "pending",
+      "event_id": "3lnfrq7ccopqnh494626l9289s",
+      "foil_key": "hill60_swell:2026-12-25:06"
+    },
+    {
+      "trigger_id": "lake_oakflats_berkeley",
+      "run_name": "Oak Flats to Berkeley",
+      "date": "2026-12-25",
+      "start": "2026-12-25T06:00:00+11:00",
+      "end": "2026-12-25T12:00:00+11:00",
+      "grade": "green",
+      "peak_median_kn": 24.6,
+      "direction_deg": 178.0,
+      "models_agreeing": 2,
+      "model_values": {
+        "ICON": 28.4,
+        "UKMO": 20.9
+      },
+      "title_tags": [
+        "2 of 4 models"
+      ],
+      "notes": [
+        "only 2 of 4 models reached the trigger; the others did not see it"
+      ],
+      "swell_m": null,
+      "swell_dir_deg": null,
+      "high_tide": null,
+      "high_tide_m": null,
+      "spots": null,
+      "watch": null,
+      "tide_state": null,
+      "confidence": "low (long range)",
+      "live_status": "pending",
+      "event_id": "5mborkceu71lnf4227isv35g6s",
+      "foil_key": "lake_oakflats_berkeley:2026-12-25:06"
+    },
+    {
+      "trigger_id": "lake_oakflats_berkeley",
+      "run_name": "Oak Flats to Berkeley",
+      "date": "2026-12-25",
+      "start": "2026-12-25T12:00:00+11:00",
+      "end": "2026-12-25T18:00:00+11:00",
+      "grade": "watch",
+      "peak_median_kn": 29.0,
+      "direction_deg": 178.0,
+      "models_agreeing": 1,
+      "model_values": {
+        "ICON": 29.0
+      },
+      "title_tags": [],
+      "notes": [],
+      "swell_m": null,
+      "swell_dir_deg": null,
+      "high_tide": null,
+      "high_tide_m": null,
+      "spots": null,
+      "watch": "1 of 4 models only (needs 2)",
+      "tide_state": null,
+      "confidence": "low (long range)",
+      "live_status": "pending",
+      "event_id": null,
+      "foil_key": "lake_oakflats_berkeley:2026-12-25:12"
+    },
+    {
+      "trigger_id": "hill60_swell",
+      "run_name": "Hill 60 swell run",
+      "date": "2026-12-25",
+      "start": "2026-12-25T19:00:00+11:00",
+      "end": "2026-12-25T21:00:00+11:00",
+      "grade": "yellow",
+      "peak_median_kn": 0.0,
+      "direction_deg": 139.0,
+      "models_agreeing": 0,
+      "model_values": {},
+      "title_tags": [],
+      "notes": [
+        "swell event, wind not required"
+      ],
+      "swell_m": 1.84,
+      "swell_dir_deg": 139.0,
+      "high_tide": null,
+      "high_tide_m": null,
+      "spots": null,
+      "watch": null,
+      "tide_state": null,
+      "confidence": "low (long range)",
+      "live_status": "pending",
+      "event_id": "r8emblbfg4nv8vtfl0c7e7bt30",
+      "foil_key": "hill60_swell:2026-12-25:19"
+    },
+    {
+      "trigger_id": "lake_ne_rare",
+      "run_name": "Sailing Club to Oak Flats",
+      "date": "2026-12-26",
+      "start": "2026-12-26T06:00:00+11:00",
+      "end": "2026-12-26T08:00:00+11:00",
+      "grade": "watch",
+      "peak_median_kn": 18.8,
+      "direction_deg": 70.0,
+      "models_agreeing": 1,
+      "model_values": {
+        "UKMO": 18.8
+      },
+      "title_tags": [
+        "RARE"
+      ],
+      "notes": [],
+      "swell_m": null,
+      "swell_dir_deg": null,
+      "high_tide": null,
+      "high_tide_m": null,
+      "spots": null,
+      "watch": "1 of 4 models only (needs 2)",
+      "tide_state": null,
+      "confidence": "low (long range)",
+      "live_status": "pending",
+      "event_id": null,
+      "foil_key": "lake_ne_rare:2026-12-26:06"
+    },
+    {
+      "trigger_id": "lake_oakflats_berkeley",
+      "run_name": "Oak Flats to Berkeley",
+      "date": "2026-12-26",
+      "start": "2026-12-26T09:00:00+11:00",
+      "end": "2026-12-26T20:00:00+11:00",
+      "grade": "watch",
+      "peak_median_kn": 20.3,
+      "direction_deg": 192.0,
+      "models_agreeing": 1,
+      "model_values": {
+        "ECMWF": 20.3
+      },
+      "title_tags": [],
+      "notes": [],
+      "swell_m": null,
+      "swell_dir_deg": null,
+      "high_tide": null,
+      "high_tide_m": null,
+      "spots": null,
+      "watch": "1 of 4 models only (needs 2)",
+      "tide_state": null,
+      "confidence": "low (long range)",
+      "live_status": "pending",
+      "event_id": null,
+      "foil_key": "lake_oakflats_berkeley:2026-12-26:09"
+    },
+    {
+      "trigger_id": "south_ocean",
+      "run_name": "South runs",
+      "date": "2026-12-26",
+      "start": "2026-12-26T09:00:00+11:00",
+      "end": "2026-12-26T14:00:00+11:00",
+      "grade": "watch",
+      "peak_median_kn": 17.9,
+      "direction_deg": 202.0,
+      "models_agreeing": 1,
+      "model_values": {
+        "ECMWF": 17.9
+      },
+      "title_tags": [],
+      "notes": [
+        "standalone Hill 60 swell run also fires: 2.1 m SE"
+      ],
+      "swell_m": null,
+      "swell_dir_deg": null,
+      "high_tide": null,
+      "high_tide_m": null,
+      "spots": null,
+      "watch": "1 of 4 models only (needs 2)",
+      "tide_state": null,
+      "confidence": "low (long range)",
+      "live_status": "pending",
+      "event_id": null,
+      "foil_key": "south_ocean:2026-12-26:09"
+    },
+    {
+      "trigger_id": "south_ocean",
+      "run_name": "South runs",
+      "date": "2026-12-26",
+      "start": "2026-12-26T18:00:00+11:00",
+      "end": "2026-12-26T19:00:00+11:00",
+      "grade": "watch",
+      "peak_median_kn": 15.7,
+      "direction_deg": 202.0,
+      "models_agreeing": 1,
+      "model_values": {
+        "ECMWF": 15.7
+      },
+      "title_tags": [],
+      "notes": [],
+      "swell_m": null,
+      "swell_dir_deg": null,
+      "high_tide": null,
+      "high_tide_m": null,
+      "spots": null,
+      "watch": "1 of 4 models only (needs 2)",
+      "tide_state": null,
+      "confidence": "low (long range)",
+      "live_status": "pending",
+      "event_id": null,
+      "foil_key": "south_ocean:2026-12-26:18"
+    },
+    {
+      "trigger_id": "lake_oakflats_berkeley",
+      "run_name": "Oak Flats to Berkeley",
+      "date": "2026-12-27",
+      "start": "2026-12-27T09:00:00+11:00",
+      "end": "2026-12-27T13:00:00+11:00",
+      "grade": "watch",
+      "peak_median_kn": 17.0,
+      "direction_deg": 173.0,
+      "models_agreeing": 1,
+      "model_values": {
+        "ECMWF": 17.0
+      },
+      "title_tags": [],
+      "notes": [],
+      "swell_m": null,
+      "swell_dir_deg": null,
+      "high_tide": null,
+      "high_tide_m": null,
+      "spots": null,
+      "watch": "1 of 4 models only (needs 2)",
+      "tide_state": null,
+      "confidence": "low (long range)",
+      "live_status": "pending",
+      "event_id": null,
+      "foil_key": "lake_oakflats_berkeley:2026-12-27:09"
+    },
+    {
+      "trigger_id": "south_ocean",
+      "run_name": "South runs",
+      "date": "2026-12-27",
+      "start": "2026-12-27T10:00:00+11:00",
+      "end": "2026-12-27T14:00:00+11:00",
+      "grade": "watch",
+      "peak_median_kn": 15.6,
+      "direction_deg": 183.0,
+      "models_agreeing": 1,
+      "model_values": {
+        "ECMWF": 15.6
+      },
+      "title_tags": [],
+      "notes": [],
+      "swell_m": null,
+      "swell_dir_deg": null,
+      "high_tide": null,
+      "high_tide_m": null,
+      "spots": null,
+      "watch": "1 of 4 models only (needs 2)",
+      "tide_state": null,
+      "confidence": "low (long range)",
+      "live_status": "pending",
+      "event_id": null,
+      "foil_key": "south_ocean:2026-12-27:10"
+    }
+  ],
+  "near_misses": [
+    {
+      "trigger_id": "lake_oakflats_berkeley",
+      "date": "2026-12-24",
+      "start": "2026-12-24T13:00:00+11:00",
+      "end": "2026-12-24T16:00:00+11:00",
+      "reason": "single_model",
+      "detail": "only ['icon_seamless'] sees it"
+    },
+    {
+      "trigger_id": "lake_oakflats_berkeley",
+      "date": "2026-12-26",
+      "start": "2026-12-26T10:00:00+11:00",
+      "end": "2026-12-26T13:00:00+11:00",
+      "reason": "single_model",
+      "detail": "only ['ecmwf_ifs025'] sees it"
+    },
+    {
+      "trigger_id": "lake_oakflats_berkeley",
+      "date": "2026-12-26",
+      "start": "2026-12-26T16:00:00+11:00",
+      "end": "2026-12-26T18:00:00+11:00",
+      "reason": "single_model",
+      "detail": "only ['ecmwf_ifs025'] sees it"
+    },
+    {
+      "trigger_id": "lake_west",
+      "date": "2026-12-24",
+      "start": "2026-12-24T08:00:00+11:00",
+      "end": "2026-12-24T11:00:00+11:00",
+      "reason": "single_model",
+      "detail": "only ['icon_seamless'] sees it"
+    },
+    {
+      "trigger_id": "entrance_ne",
+      "date": "2026-12-26",
+      "start": "2026-12-26T06:00:00+11:00",
+      "end": "2026-12-26T21:00:00+11:00",
+      "reason": "single_model",
+      "detail": "only ['ukmo_seamless'] sees it"
+    },
+    {
+      "trigger_id": "entrance_swell",
+      "date": "2026-12-22",
+      "start": "2026-12-22T06:00:00+11:00",
+      "end": "2026-12-22T07:03:45+11:00",
+      "reason": "off_tide",
+      "detail": "runnable but outside the preferred run-out (07:03-09:03); kept as watch"
+    },
+    {
+      "trigger_id": "entrance_ne",
+      "date": "2026-12-22",
+      "start": "2026-12-22T14:00:00+11:00",
+      "end": "2026-12-22T16:00:00+11:00",
+      "reason": "off_tide",
+      "detail": "runnable but outside the preferred run-out (19:46-21:46); kept as watch"
+    },
+    {
+      "trigger_id": "entrance_swell",
+      "date": "2026-12-22",
+      "start": "2026-12-22T18:00:00+11:00",
+      "end": "2026-12-22T19:46:09.230769+11:00",
+      "reason": "off_tide",
+      "detail": "runnable but outside the preferred run-out (19:46-21:46); kept as yellow"
+    },
+    {
+      "trigger_id": "entrance_swell",
+      "date": "2026-12-23",
+      "start": "2026-12-23T06:00:00+11:00",
+      "end": "2026-12-23T07:53:20+11:00",
+      "reason": "off_tide",
+      "detail": "runnable but outside the preferred run-out (07:53-09:53); kept as green"
+    },
+    {
+      "trigger_id": "entrance_swell",
+      "date": "2026-12-23",
+      "start": "2026-12-23T14:45:00+11:00",
+      "end": "2026-12-23T21:00:00+11:00",
+      "reason": "off_tide",
+      "detail": "runnable but outside the preferred run-out (20:47-22:47); kept as green"
+    },
+    {
+      "trigger_id": "south_ocean",
+      "date": "2026-12-24",
+      "start": "2026-12-24T14:00:00+11:00",
+      "end": "2026-12-24T15:00:00+11:00",
+      "reason": "single_model",
+      "detail": "only ['icon_seamless'] sees it"
+    },
+    {
+      "trigger_id": "south_ocean",
+      "date": "2026-12-25",
+      "start": "2026-12-25T06:00:00+11:00",
+      "end": "2026-12-25T18:00:00+11:00",
+      "reason": "single_model",
+      "detail": "only ['icon_seamless'] sees it"
+    },
+    {
+      "trigger_id": "ne_ocean",
+      "date": "2026-12-26",
+      "start": "2026-12-26T14:00:00+11:00",
+      "end": "2026-12-26T17:00:00+11:00",
+      "reason": "cross_swell",
+      "detail": "cross swell 2.3 m SE, 62 deg off the wind"
+    },
+    {
+      "trigger_id": "ne_ocean",
+      "date": "2026-12-23",
+      "start": "2026-12-23T13:00:00+11:00",
+      "end": "2026-12-23T16:00:00+11:00",
+      "reason": "single_model",
+      "detail": "models never agree on the same hour: ['gfs_seamless', 'icon_seamless']"
+    },
+    {
+      "trigger_id": "ne_ocean",
+      "date": "2026-12-23",
+      "start": "2026-12-23T19:00:00+11:00",
+      "end": "2026-12-23T20:00:00+11:00",
+      "reason": "single_model",
+      "detail": "only ['ukmo_seamless'] sees it"
+    },
+    {
+      "trigger_id": "ne_ocean",
+      "date": "2026-12-26",
+      "start": "2026-12-26T09:00:00+11:00",
+      "end": "2026-12-26T21:00:00+11:00",
+      "reason": "single_model",
+      "detail": "models never agree on the same hour: ['gfs_seamless', 'ukmo_seamless']"
+    }
+  ]
+}
