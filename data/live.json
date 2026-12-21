@@ -1,19 +1,19 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-21T12:00:26.583760+11:00",
+  "generated_at": "2026-12-21T12:30:30.575236+11:00",
   "obs": {
     "station": "Bellambi",
-    "time": "2026-12-21T11:30:00+11:00",
-    "speed_kn": 18.9,
-    "gust_kn": 22.1,
-    "dir_deg": 45.0
+    "time": "2026-12-21T12:00:00+11:00",
+    "speed_kn": 21.1,
+    "gust_kn": 23.2,
+    "dir_deg": 22.5
   },
   "holfuy": null,
   "port_kembla": {
     "station": "Port Kembla Harbour",
-    "time": "2026-12-21T11:30:00+11:00",
-    "speed_kn": 13.0,
-    "gust_kn": 17.3,
+    "time": "2026-12-21T12:00:00+11:00",
+    "speed_kn": 14.0,
+    "gust_kn": 18.9,
     "dir_deg": 45.0
   },
   "checks": [],
@@ -22,19 +22,19 @@
       "trigger_id": "entrance_ne",
       "run_name": "Lake Entrance (NE wind)",
       "station": "Bellambi",
-      "speed_kn": 18.9,
-      "dir_deg": 45.0,
+      "speed_kn": 21.1,
+      "dir_deg": 22.5,
       "threshold_kn": 16.2,
       "detail": "Run-out gate today: 06:12-08:12, 18:43-20:43.",
       "foil_key": "live-alert:2026-12-21:entrance",
-      "created": true
+      "created": false
     },
     {
       "trigger_id": "ne_ocean",
       "run_name": "NE ocean runs",
       "station": "Bellambi",
-      "speed_kn": 18.9,
-      "dir_deg": 45.0,
+      "speed_kn": 21.1,
+      "dir_deg": 22.5,
       "threshold_kn": 10.0,
       "detail": "",
       "foil_key": "live-alert:2026-12-21:ocean",
@@ -45,14 +45,15 @@
     {
       "location": "ocean",
       "station": "Bellambi",
-      "observed_kn": 18.9,
+      "observed_kn": 21.1,
       "forecast_kn": 11.7,
-      "gap_kn": 7.2,
-      "flagged": false
+      "gap_kn": 9.4,
+      "flagged": true
     }
   ],
   "token_expires_at": "2027-07-31 14:00:00 UTC",
   "notes": [
-    "Holfuy fetch failed, lake safety-net check skipped this hour: Holfuy 366: missing key 'wind'"
+    "Holfuy fetch failed, lake safety-net check skipped this hour: Holfuy 366: missing key 'wind'",
+    "MODEL BUST (ocean): observed 21 kn vs forecast 12 kn at Bellambi"
   ]
 }
