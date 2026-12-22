@@ -1,34 +1,34 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-22T17:45:26.156282+11:00",
+  "generated_at": "2026-12-22T19:00:23.441348+11:00",
   "sources": {
     "open_meteo_sun": {
       "ok": true,
-      "fetched_at": "2026-12-22T17:45:26.262203+11:00",
+      "fetched_at": "2026-12-22T19:00:23.613383+11:00",
       "detail": null,
       "error": null
     },
     "open_meteo_wind_lake": {
       "ok": true,
-      "fetched_at": "2026-12-22T17:45:26.358775+11:00",
+      "fetched_at": "2026-12-22T19:00:23.717314+11:00",
       "detail": null,
       "error": null
     },
     "open_meteo_wind_entrance": {
       "ok": true,
-      "fetched_at": "2026-12-22T17:45:26.498003+11:00",
+      "fetched_at": "2026-12-22T19:00:23.793316+11:00",
       "detail": null,
       "error": null
     },
     "open_meteo_wind_ocean": {
       "ok": true,
-      "fetched_at": "2026-12-22T17:45:26.600201+11:00",
+      "fetched_at": "2026-12-22T19:00:23.963453+11:00",
       "detail": null,
       "error": null
     },
     "open_meteo_marine": {
       "ok": true,
-      "fetched_at": "2026-12-22T17:45:27.018030+11:00",
+      "fetched_at": "2026-12-22T19:00:24.380105+11:00",
       "detail": null,
       "error": null
     },
@@ -78,8 +78,8 @@
     },
     {
       "time": "2026-12-22T07:00:00+11:00",
-      "lake": 3.7,
-      "ocean": 6.5
+      "lake": 3.6,
+      "ocean": 6.4
     },
     {
       "time": "2026-12-22T08:00:00+11:00",
@@ -89,12 +89,12 @@
     {
       "time": "2026-12-22T09:00:00+11:00",
       "lake": 4.4,
-      "ocean": 6.7
+      "ocean": 6.9
     },
     {
       "time": "2026-12-22T10:00:00+11:00",
       "lake": 7.0,
-      "ocean": 8.1
+      "ocean": 8.4
     },
     {
       "time": "2026-12-22T11:00:00+11:00",
@@ -158,8 +158,8 @@
     },
     {
       "time": "2026-12-22T23:00:00+11:00",
-      "lake": 5.1,
-      "ocean": 7.2
+      "lake": 5.0,
+      "ocean": 7.1
     }
   ],
   "windows": [
@@ -268,11 +268,11 @@
       "end": "2026-12-22T19:46:09.230769+11:00",
       "grade": "yellow",
       "peak_median_kn": 10.2,
-      "direction_deg": 38.0,
+      "direction_deg": 39.0,
       "models_agreeing": 4,
       "model_values": {
         "GFS": 10.3,
-        "ECMWF": 4.8,
+        "ECMWF": 4.1,
         "ICON": 10.2,
         "UKMO": 15.2
       },
@@ -302,11 +302,11 @@
       "end": "2026-12-22T21:00:00+11:00",
       "grade": "red",
       "peak_median_kn": 7.0,
-      "direction_deg": 26.0,
+      "direction_deg": 34.0,
       "models_agreeing": 4,
       "model_values": {
         "GFS": 7.4,
-        "ECMWF": 2.5,
+        "ECMWF": 1.7,
         "ICON": 6.7,
         "UKMO": 12.2
       },
@@ -336,7 +336,7 @@
       "models_agreeing": 4,
       "model_values": {
         "GFS": 4.9,
-        "ECMWF": 7.4,
+        "ECMWF": 7.8,
         "ICON": 5.7,
         "UKMO": 2.8
       },
@@ -366,11 +366,11 @@
       "end": "2026-12-23T09:53:20+11:00",
       "grade": "red",
       "peak_median_kn": 4.8,
-      "direction_deg": 320.0,
+      "direction_deg": 321.0,
       "models_agreeing": 4,
       "model_values": {
         "GFS": 5.1,
-        "ECMWF": 8.1,
+        "ECMWF": 8.8,
         "ICON": 4.5,
         "UKMO": 1.4
       },
@@ -395,12 +395,12 @@
       "start": "2026-12-23T15:00:00+11:00",
       "end": "2026-12-23T21:00:00+11:00",
       "grade": "green",
-      "peak_median_kn": 7.5,
-      "direction_deg": 354.0,
+      "peak_median_kn": 7.6,
+      "direction_deg": 342.0,
       "models_agreeing": 4,
       "model_values": {
         "GFS": 8.1,
-        "ECMWF": 4.8,
+        "ECMWF": 7.5,
         "ICON": 7.7,
         "UKMO": 7.4
       },
@@ -457,11 +457,11 @@
       "end": "2026-12-24T08:50:00+11:00",
       "grade": "green",
       "peak_median_kn": 10.4,
-      "direction_deg": 256.0,
+      "direction_deg": 255.0,
       "models_agreeing": 4,
       "model_values": {
         "GFS": 9.7,
-        "ECMWF": 17.5,
+        "ECMWF": 15.2,
         "ICON": 11.2,
         "UKMO": 7.5
       },
@@ -490,11 +490,11 @@
       "start": "2026-12-24T06:00:00+11:00",
       "end": "2026-12-24T07:00:00+11:00",
       "grade": "watch",
-      "peak_median_kn": 17.5,
-      "direction_deg": 261.0,
+      "peak_median_kn": 15.2,
+      "direction_deg": 256.0,
       "models_agreeing": 1,
       "model_values": {
-        "ECMWF": 17.5
+        "ECMWF": 15.2
       },
       "title_tags": [],
       "notes": [],
@@ -517,12 +517,12 @@
       "start": "2026-12-24T08:50:00+11:00",
       "end": "2026-12-24T10:50:00+11:00",
       "grade": "green",
-      "peak_median_kn": 11.1,
-      "direction_deg": 226.0,
+      "peak_median_kn": 12.6,
+      "direction_deg": 227.0,
       "models_agreeing": 4,
       "model_values": {
         "GFS": 6.4,
-        "ECMWF": 9.1,
+        "ECMWF": 12.2,
         "ICON": 13.0,
         "UKMO": 15.2
       },
@@ -572,7 +572,7 @@
       "run_name": "South runs",
       "date": "2026-12-24",
       "start": "2026-12-24T11:00:00+11:00",
-      "end": "2026-12-24T20:00:00+11:00",
+      "end": "2026-12-24T21:00:00+11:00",
       "grade": "watch",
       "peak_median_kn": 21.2,
       "direction_deg": 190.0,
@@ -633,12 +633,12 @@
       "start": "2026-12-24T15:41:03.157895+11:00",
       "end": "2026-12-24T18:00:00+11:00",
       "grade": "watch",
-      "peak_median_kn": 11.3,
-      "direction_deg": 186.0,
+      "peak_median_kn": 14.9,
+      "direction_deg": 199.0,
       "models_agreeing": 3,
       "model_values": {
         "GFS": 11.3,
-        "ECMWF": 3.8,
+        "ECMWF": 14.9,
         "ICON": 23.6
       },
       "title_tags": [
@@ -658,33 +658,6 @@
       "live_status": "pending",
       "event_id": null,
       "foil_key": "entrance_swell:2026-12-24:15"
-    },
-    {
-      "trigger_id": "lake_oakflats_berkeley",
-      "run_name": "Oak Flats to Berkeley",
-      "date": "2026-12-24",
-      "start": "2026-12-24T18:00:00+11:00",
-      "end": "2026-12-24T19:00:00+11:00",
-      "grade": "watch",
-      "peak_median_kn": 20.3,
-      "direction_deg": 201.0,
-      "models_agreeing": 1,
-      "model_values": {
-        "UKMO": 20.3
-      },
-      "title_tags": [],
-      "notes": [],
-      "swell_m": null,
-      "swell_dir_deg": null,
-      "high_tide": null,
-      "high_tide_m": null,
-      "spots": null,
-      "watch": "1 of 4 models only (needs 2)",
-      "tide_state": null,
-      "confidence": "normal",
-      "live_status": "pending",
-      "event_id": null,
-      "foil_key": "lake_oakflats_berkeley:2026-12-24:18"
     },
     {
       "trigger_id": "lake_west",
@@ -720,19 +693,16 @@
       "start": "2026-12-24T19:00:00+11:00",
       "end": "2026-12-24T21:00:00+11:00",
       "grade": "green",
-      "peak_median_kn": 20.3,
-      "direction_deg": 208.0,
-      "models_agreeing": 2,
+      "peak_median_kn": 20.6,
+      "direction_deg": 205.0,
+      "models_agreeing": 3,
       "model_values": {
+        "ECMWF": 20.6,
         "ICON": 21.2,
         "UKMO": 19.4
       },
-      "title_tags": [
-        "2 of 4 models"
-      ],
-      "notes": [
-        "only 2 of 4 models reached the trigger; the others did not see it"
-      ],
+      "title_tags": [],
+      "notes": [],
       "swell_m": null,
       "swell_dir_deg": null,
       "high_tide": null,
@@ -781,33 +751,6 @@
       "trigger_id": "south_ocean",
       "run_name": "South runs",
       "date": "2026-12-25",
-      "start": "2026-12-25T08:00:00+11:00",
-      "end": "2026-12-25T12:00:00+11:00",
-      "grade": "watch",
-      "peak_median_kn": 24.5,
-      "direction_deg": 204.0,
-      "models_agreeing": 1,
-      "model_values": {
-        "ICON": 24.5
-      },
-      "title_tags": [],
-      "notes": [],
-      "swell_m": null,
-      "swell_dir_deg": null,
-      "high_tide": null,
-      "high_tide_m": null,
-      "spots": null,
-      "watch": "1 of 4 models only (needs 2)",
-      "tide_state": null,
-      "confidence": "normal",
-      "live_status": "pending",
-      "event_id": null,
-      "foil_key": "south_ocean:2026-12-25:08"
-    },
-    {
-      "trigger_id": "south_ocean",
-      "run_name": "South runs",
-      "date": "2026-12-25",
       "start": "2026-12-25T12:00:00+11:00",
       "end": "2026-12-25T16:00:00+11:00",
       "grade": "green",
@@ -846,29 +789,92 @@
       "run_name": "South runs",
       "date": "2026-12-25",
       "start": "2026-12-25T16:00:00+11:00",
-      "end": "2026-12-25T21:00:00+11:00",
+      "end": "2026-12-25T17:00:00+11:00",
       "grade": "watch",
-      "peak_median_kn": 19.5,
-      "direction_deg": 180.0,
-      "models_agreeing": 1,
+      "peak_median_kn": 17.8,
+      "direction_deg": 184.0,
+      "models_agreeing": 3,
       "model_values": {
-        "UKMO": 19.5
+        "GFS": 16.6,
+        "ECMWF": 17.8,
+        "UKMO": 20.6
       },
       "title_tags": [],
-      "notes": [
-        "standalone Hill 60 swell run also fires: 1.8 m SSE"
-      ],
+      "notes": [],
       "swell_m": null,
       "swell_dir_deg": null,
       "high_tide": null,
       "high_tide_m": null,
       "spots": null,
-      "watch": "1 of 4 models only (needs 2)",
+      "watch": "18 kn, needs 18",
       "tide_state": null,
       "confidence": "normal",
       "live_status": "pending",
       "event_id": null,
       "foil_key": "south_ocean:2026-12-25:16"
+    },
+    {
+      "trigger_id": "south_ocean",
+      "run_name": "South runs",
+      "date": "2026-12-25",
+      "start": "2026-12-25T17:00:00+11:00",
+      "end": "2026-12-25T19:00:00+11:00",
+      "grade": "yellow",
+      "peak_median_kn": 19.2,
+      "direction_deg": 188.0,
+      "models_agreeing": 2,
+      "model_values": {
+        "ECMWF": 18.5,
+        "UKMO": 20.0
+      },
+      "title_tags": [
+        "2 of 4 models"
+      ],
+      "notes": [
+        "south swell 1.2 m SE",
+        "only 2 of 4 models reached the trigger; the others did not see it"
+      ],
+      "swell_m": 1.18,
+      "swell_dir_deg": 146.0,
+      "high_tide": null,
+      "high_tide_m": null,
+      "spots": [
+        "Bellambi red buoy",
+        "Hill 60"
+      ],
+      "watch": null,
+      "tide_state": null,
+      "confidence": "normal",
+      "live_status": "pending",
+      "event_id": "3gdkj7q7bvdrpli0dnkmh03b0k",
+      "foil_key": "south_ocean:2026-12-25:17"
+    },
+    {
+      "trigger_id": "hill60_swell",
+      "run_name": "Hill 60 swell run",
+      "date": "2026-12-25",
+      "start": "2026-12-25T20:00:00+11:00",
+      "end": "2026-12-25T21:00:00+11:00",
+      "grade": "yellow",
+      "peak_median_kn": 0.0,
+      "direction_deg": 159.0,
+      "models_agreeing": 0,
+      "model_values": {},
+      "title_tags": [],
+      "notes": [
+        "swell event, wind not required"
+      ],
+      "swell_m": 1.8,
+      "swell_dir_deg": 159.0,
+      "high_tide": null,
+      "high_tide_m": null,
+      "spots": null,
+      "watch": null,
+      "tide_state": null,
+      "confidence": "normal",
+      "live_status": "pending",
+      "event_id": "ihp26l5v741bkm1u9tg03921p8",
+      "foil_key": "hill60_swell:2026-12-25:20"
     },
     {
       "trigger_id": "entrance_swell",
@@ -878,11 +884,11 @@
       "end": "2026-12-27T11:28:25.263158+11:00",
       "grade": "green",
       "peak_median_kn": 3.3,
-      "direction_deg": 297.0,
+      "direction_deg": 292.0,
       "models_agreeing": 4,
       "model_values": {
         "GFS": 3.3,
-        "ECMWF": 4.8,
+        "ECMWF": 6.4,
         "ICON": 3.2,
         "UKMO": 2.0
       },
@@ -911,12 +917,12 @@
       "start": "2026-12-27T11:28:25.263158+11:00",
       "end": "2026-12-27T13:28:25.263158+11:00",
       "grade": "green",
-      "peak_median_kn": 10.4,
-      "direction_deg": 276.0,
+      "peak_median_kn": 8.8,
+      "direction_deg": 284.0,
       "models_agreeing": 4,
       "model_values": {
         "GFS": 2.0,
-        "ECMWF": 11.7,
+        "ECMWF": 8.3,
         "ICON": 11.5,
         "UKMO": 9.3
       },
@@ -941,12 +947,12 @@
       "start": "2026-12-27T18:24:42.352941+11:00",
       "end": "2026-12-27T21:00:00+11:00",
       "grade": "yellow",
-      "peak_median_kn": 2.2,
-      "direction_deg": 49.0,
+      "peak_median_kn": 3.0,
+      "direction_deg": 34.0,
       "models_agreeing": 4,
       "model_values": {
         "GFS": 3.9,
-        "ECMWF": 2.3,
+        "ECMWF": 4.1,
         "ICON": 2.0,
         "UKMO": 2.0
       },
@@ -975,12 +981,12 @@
       "start": "2026-12-28T06:00:00+11:00",
       "end": "2026-12-28T12:20:00+11:00",
       "grade": "yellow",
-      "peak_median_kn": 4.1,
-      "direction_deg": 226.0,
+      "peak_median_kn": 4.2,
+      "direction_deg": 231.0,
       "models_agreeing": 4,
       "model_values": {
         "GFS": 4.3,
-        "ECMWF": 3.9,
+        "ECMWF": 4.1,
         "ICON": 3.2,
         "UKMO": 4.5
       },
@@ -1009,12 +1015,12 @@
       "start": "2026-12-28T12:20:00+11:00",
       "end": "2026-12-28T14:20:00+11:00",
       "grade": "yellow",
-      "peak_median_kn": 11.4,
-      "direction_deg": 111.0,
+      "peak_median_kn": 10.6,
+      "direction_deg": 110.0,
       "models_agreeing": 4,
       "model_values": {
         "GFS": 13.6,
-        "ECMWF": 11.5,
+        "ECMWF": 9.9,
         "ICON": 11.3,
         "UKMO": 6.8
       },
@@ -1145,6 +1151,14 @@
       "end": "2026-12-24T18:00:00+11:00",
       "reason": "single_model",
       "detail": "models never agree on the same hour: ['icon_seamless', 'ukmo_seamless']"
+    },
+    {
+      "trigger_id": "south_ocean",
+      "date": "2026-12-24",
+      "start": "2026-12-24T20:00:00+11:00",
+      "end": "2026-12-24T21:00:00+11:00",
+      "reason": "single_model",
+      "detail": "only ['ecmwf_ifs025'] sees it"
     },
     {
       "trigger_id": "ne_ocean",
