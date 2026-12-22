@@ -1,31 +1,26 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-23T07:30:23.350398+11:00",
+  "generated_at": "2026-12-23T08:00:46.061699+11:00",
   "obs": {
     "station": "Bellambi",
-    "time": "2026-12-23T07:00:00+11:00",
-    "speed_kn": 13.0,
-    "gust_kn": 15.1,
+    "time": "2026-12-23T07:30:00+11:00",
+    "speed_kn": 11.9,
+    "gust_kn": 17.8,
     "dir_deg": 45.0
   },
   "holfuy": null,
   "port_kembla": {
     "station": "Port Kembla Harbour",
-    "time": "2026-12-23T07:00:00+11:00",
-    "speed_kn": 7.0,
+    "time": "2026-12-23T07:30:00+11:00",
+    "speed_kn": 5.9,
     "gust_kn": 10.3,
-    "dir_deg": 0.0
+    "dir_deg": 292.5
   },
   "checks": [
     {
-      "foil_key": "entrance_swell:2026-12-23:06",
-      "state": "pending",
-      "live_line": "onshore but not wrecking it: 13 kn NE at 07:00 (Bellambi)"
-    },
-    {
       "foil_key": "entrance_swell:2026-12-23:07",
       "state": "pending",
-      "live_line": "onshore but not wrecking it: 13 kn NE at 07:00 (Bellambi)"
+      "live_line": "onshore but not wrecking it: 12 kn NE at 07:30 (Bellambi)"
     }
   ],
   "alerts": [
@@ -33,21 +28,21 @@
       "trigger_id": "ne_ocean",
       "run_name": "NE ocean runs",
       "station": "Bellambi",
-      "speed_kn": 13.0,
+      "speed_kn": 11.9,
       "dir_deg": 45.0,
       "threshold_kn": 10.0,
       "detail": "",
       "foil_key": "live-alert:2026-12-23:ocean",
-      "created": true
+      "created": false
     }
   ],
   "bias": [
     {
       "location": "ocean",
       "station": "Bellambi",
-      "observed_kn": 13.0,
-      "forecast_kn": 8.2,
-      "gap_kn": 4.8,
+      "observed_kn": 11.9,
+      "forecast_kn": 8.9,
+      "gap_kn": 3.0,
       "flagged": false
     }
   ],
