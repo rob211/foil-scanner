@@ -1,29 +1,40 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-23T13:30:22.797840+11:00",
+  "generated_at": "2026-12-23T13:38:33.256782+11:00",
   "obs": {
     "station": "Bellambi",
-    "time": "2026-12-23T13:19:00+11:00",
-    "speed_kn": 21.1,
-    "gust_kn": 29.2,
-    "dir_deg": 22.5
+    "time": "2026-12-23T13:30:00+11:00",
+    "speed_kn": 23.8,
+    "gust_kn": 30.8,
+    "dir_deg": 45.0
   },
   "holfuy": null,
   "port_kembla": {
     "station": "Port Kembla Harbour",
-    "time": "2026-12-23T13:20:00+11:00",
-    "speed_kn": 16.2,
-    "gust_kn": 27.0,
+    "time": "2026-12-23T13:30:00+11:00",
+    "speed_kn": 18.9,
+    "gust_kn": 25.9,
     "dir_deg": 45.0
   },
   "checks": [],
   "alerts": [
     {
+      "trigger_id": "lake_ne_rare",
+      "run_name": "Sailing Club to Oak Flats",
+      "station": "Bellambi",
+      "speed_kn": 23.8,
+      "dir_deg": 45.0,
+      "threshold_kn": 22.5,
+      "detail": "",
+      "foil_key": "live-alert:2026-12-23:lake",
+      "created": true
+    },
+    {
       "trigger_id": "entrance_ne",
       "run_name": "Lake Entrance (NE wind)",
       "station": "Bellambi",
-      "speed_kn": 21.1,
-      "dir_deg": 22.5,
+      "speed_kn": 23.8,
+      "dir_deg": 45.0,
       "threshold_kn": 16.2,
       "detail": "Run-out gate today: 07:53-09:53, 20:42-22:42.",
       "foil_key": "live-alert:2026-12-23:entrance",
@@ -33,8 +44,8 @@
       "trigger_id": "ne_ocean",
       "run_name": "NE ocean runs",
       "station": "Bellambi",
-      "speed_kn": 21.1,
-      "dir_deg": 22.5,
+      "speed_kn": 23.8,
+      "dir_deg": 45.0,
       "threshold_kn": 10.0,
       "detail": "",
       "foil_key": "live-alert:2026-12-23:ocean",
@@ -45,14 +56,15 @@
     {
       "location": "ocean",
       "station": "Bellambi",
-      "observed_kn": 21.1,
+      "observed_kn": 23.8,
       "forecast_kn": 14.0,
-      "gap_kn": 7.1,
-      "flagged": false
+      "gap_kn": 9.8,
+      "flagged": true
     }
   ],
-  "token_expires_at": "2027-07-31 14:00:00 UTC",
+  "token_expires_at": null,
   "notes": [
-    "Holfuy fetch failed, lake safety-net check skipped this hour: Holfuy 366: missing key 'wind'"
+    "Holfuy fetch failed, lake safety-net check skipped this hour: Holfuy 366: missing key 'wind'",
+    "MODEL BUST (ocean): observed 24 kn vs forecast 14 kn at Bellambi"
   ]
 }
