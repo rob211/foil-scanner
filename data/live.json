@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-26T07:42:14.139238+11:00",
+  "generated_at": "2026-12-26T08:01:10.272474+11:00",
   "obs": {
     "station": "Bellambi",
     "time": "2026-12-26T07:30:00+11:00",
@@ -29,12 +29,12 @@
       "location": "ocean",
       "station": "Bellambi",
       "observed_kn": 3.8,
-      "forecast_kn": 6.0,
-      "gap_kn": -2.2,
+      "forecast_kn": 5.9,
+      "gap_kn": -2.1,
       "flagged": false
     }
   ],
-  "token_expires_at": null,
+  "token_expires_at": "2027-07-31 14:00:00 UTC",
   "notes": [
     "Holfuy fetch failed, lake safety-net check skipped this hour: Holfuy 366: missing key 'wind'"
   ]
