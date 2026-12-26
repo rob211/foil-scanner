@@ -1,34 +1,34 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-26T13:01:27.074514+11:00",
+  "generated_at": "2026-12-26T15:01:11.964613+11:00",
   "sources": {
     "open_meteo_sun": {
       "ok": true,
-      "fetched_at": "2026-12-26T13:01:27.105689+11:00",
+      "fetched_at": "2026-12-26T15:01:12.058692+11:00",
       "detail": null,
       "error": null
     },
     "open_meteo_wind_lake": {
       "ok": true,
-      "fetched_at": "2026-12-26T13:01:27.138527+11:00",
+      "fetched_at": "2026-12-26T15:01:12.153252+11:00",
       "detail": null,
       "error": null
     },
     "open_meteo_wind_entrance": {
       "ok": true,
-      "fetched_at": "2026-12-26T13:01:27.169244+11:00",
+      "fetched_at": "2026-12-26T15:01:12.236787+11:00",
       "detail": null,
       "error": null
     },
     "open_meteo_wind_ocean": {
       "ok": true,
-      "fetched_at": "2026-12-26T13:01:27.201241+11:00",
+      "fetched_at": "2026-12-26T15:01:12.331598+11:00",
       "detail": null,
       "error": null
     },
     "open_meteo_marine": {
       "ok": true,
-      "fetched_at": "2026-12-26T13:01:27.915336+11:00",
+      "fetched_at": "2026-12-26T15:01:12.717758+11:00",
       "detail": null,
       "error": null
     },
