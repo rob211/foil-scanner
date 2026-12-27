@@ -1,26 +1,26 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-27T19:01:24.298093+11:00",
+  "generated_at": "2026-12-27T19:31:15.567414+11:00",
   "obs": {
     "station": "Bellambi",
-    "time": "2026-12-27T18:30:00+11:00",
-    "speed_kn": 3.2,
-    "gust_kn": 4.9,
+    "time": "2026-12-27T19:00:00+11:00",
+    "speed_kn": 1.1,
+    "gust_kn": 3.8,
     "dir_deg": 0.0
   },
   "holfuy": null,
   "port_kembla": {
     "station": "Port Kembla Harbour",
-    "time": "2026-12-27T18:30:00+11:00",
+    "time": "2026-12-27T19:00:00+11:00",
     "speed_kn": 2.2,
-    "gust_kn": 3.2,
-    "dir_deg": 337.5
+    "gust_kn": 3.8,
+    "dir_deg": 0.0
   },
   "checks": [
     {
       "foil_key": "entrance_swell:2026-12-27:18",
       "state": "confirmed",
-      "live_line": "wind favourable for the swell: 3 kn N at 18:30 (Bellambi)"
+      "live_line": "wind favourable for the swell: 1 kn N at 19:00 (Bellambi)"
     }
   ],
   "alerts": [],
@@ -28,9 +28,9 @@
     {
       "location": "ocean",
       "station": "Bellambi",
-      "observed_kn": 3.2,
-      "forecast_kn": 7.7,
-      "gap_kn": -4.5,
+      "observed_kn": 1.1,
+      "forecast_kn": 7.8,
+      "gap_kn": -6.7,
       "flagged": false
     }
   ],
