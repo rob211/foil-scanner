@@ -1,34 +1,34 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-28T21:01:20.256551+11:00",
+  "generated_at": "2026-12-28T23:01:19.010439+11:00",
   "sources": {
     "open_meteo_sun": {
       "ok": true,
-      "fetched_at": "2026-12-28T21:01:20.289695+11:00",
+      "fetched_at": "2026-12-28T23:01:19.208694+11:00",
       "detail": null,
       "error": null
     },
     "open_meteo_wind_lake": {
       "ok": true,
-      "fetched_at": "2026-12-28T21:01:20.324703+11:00",
+      "fetched_at": "2026-12-28T23:01:19.454335+11:00",
       "detail": null,
       "error": null
     },
     "open_meteo_wind_entrance": {
       "ok": true,
-      "fetched_at": "2026-12-28T21:01:20.360462+11:00",
+      "fetched_at": "2026-12-28T23:01:19.618083+11:00",
       "detail": null,
       "error": null
     },
     "open_meteo_wind_ocean": {
       "ok": true,
-      "fetched_at": "2026-12-28T21:01:20.456721+11:00",
+      "fetched_at": "2026-12-28T23:01:19.825416+11:00",
       "detail": null,
       "error": null
     },
     "open_meteo_marine": {
       "ok": true,
-      "fetched_at": "2026-12-28T21:01:21.171164+11:00",
+      "fetched_at": "2026-12-28T23:01:20.347334+11:00",
       "detail": null,
       "error": null
     },
@@ -128,8 +128,8 @@
     },
     {
       "time": "2026-12-28T17:00:00+11:00",
-      "lake": 7.3,
-      "ocean": 8.9
+      "lake": 7.0,
+      "ocean": 8.6
     },
     {
       "time": "2026-12-28T18:00:00+11:00",
@@ -139,17 +139,17 @@
     {
       "time": "2026-12-28T19:00:00+11:00",
       "lake": 2.8,
-      "ocean": 6.1
+      "ocean": 6.2
     },
     {
       "time": "2026-12-28T20:00:00+11:00",
       "lake": 1.4,
-      "ocean": 4.9
+      "ocean": 4.8
     },
     {
       "time": "2026-12-28T21:00:00+11:00",
-      "lake": 1.1,
-      "ocean": 4.7
+      "lake": 1.0,
+      "ocean": 4.6
     },
     {
       "time": "2026-12-28T22:00:00+11:00",
@@ -236,13 +236,13 @@
       "run_name": "Lake Entrance (NE wind)",
       "date": "2026-12-29",
       "start": "2026-12-29T14:00:00+11:00",
-      "end": "2026-12-29T15:00:00+11:00",
+      "end": "2026-12-29T15:44:00+11:00",
       "grade": "yellow",
-      "peak_median_kn": 17.2,
-      "direction_deg": 50.0,
+      "peak_median_kn": 17.3,
+      "direction_deg": 46.0,
       "models_agreeing": 2,
       "model_values": {
-        "ICON": 17.1,
+        "GFS": 17.3,
         "UKMO": 17.3
       },
       "title_tags": [
@@ -270,23 +270,21 @@
       "start": "2026-12-29T14:00:00+11:00",
       "end": "2026-12-29T20:00:00+11:00",
       "grade": "yellow",
-      "peak_median_kn": 15.1,
+      "peak_median_kn": 15.2,
       "direction_deg": 60.0,
-      "models_agreeing": 2,
+      "models_agreeing": 3,
       "model_values": {
-        "ICON": 15.7,
-        "UKMO": 14.4
+        "GFS": 15.8,
+        "ICON": 14.4,
+        "UKMO": 15.2
       },
       "title_tags": [
         "off-angle ENE",
-        "cross swell 0.6 m E",
-        "2 of 4 models"
+        "cross swell 0.6 m E"
       ],
-      "notes": [
-        "only 2 of 4 models reached the trigger; the others did not see it"
-      ],
-      "swell_m": 0.58,
-      "swell_dir_deg": 88.0,
+      "notes": [],
+      "swell_m": 0.56,
+      "swell_dir_deg": 86.0,
       "high_tide": null,
       "high_tide_m": null,
       "spots": null,
@@ -305,10 +303,10 @@
       "end": "2026-12-30T15:00:00+11:00",
       "grade": "yellow",
       "peak_median_kn": 12.3,
-      "direction_deg": 224.0,
+      "direction_deg": 219.0,
       "models_agreeing": 4,
       "model_values": {
-        "GFS": 9.3,
+        "GFS": 8.0,
         "ECMWF": 13.0,
         "ICON": 14.4,
         "UKMO": 11.6
@@ -447,12 +445,12 @@
       "start": "2027-01-01T10:00:00+11:00",
       "end": "2027-01-01T20:00:00+11:00",
       "grade": "watch",
-      "peak_median_kn": 16.8,
-      "direction_deg": 168.0,
+      "peak_median_kn": 17.0,
+      "direction_deg": 166.0,
       "models_agreeing": 2,
       "model_values": {
-        "ICON": 17.7,
-        "UKMO": 15.8
+        "ICON": 18.0,
+        "UKMO": 16.1
       },
       "title_tags": [],
       "notes": [],
@@ -471,48 +469,15 @@
     {
       "trigger_id": "ne_ocean",
       "run_name": "NE run (Easty / South Beach / Sandon)",
-      "date": "2027-01-02",
-      "start": "2027-01-02T19:00:00+11:00",
-      "end": "2027-01-02T20:00:00+11:00",
-      "grade": "yellow",
-      "peak_median_kn": 11.8,
-      "direction_deg": 45.0,
-      "models_agreeing": 2,
-      "model_values": {
-        "GFS": 11.1,
-        "ICON": 12.4
-      },
-      "title_tags": [
-        "cross swell 0.8 m SSE",
-        "2 of 4 models"
-      ],
-      "notes": [
-        "only 2 of 4 models reached the trigger; the others did not see it"
-      ],
-      "swell_m": 0.78,
-      "swell_dir_deg": 148.0,
-      "high_tide": null,
-      "high_tide_m": null,
-      "spots": null,
-      "watch": null,
-      "tide_state": null,
-      "confidence": "low (long range)",
-      "live_status": "pending",
-      "event_id": "7cjc41j3bhe64pbcv75gv18bs8",
-      "foil_key": "ne_ocean:2027-01-02:19"
-    },
-    {
-      "trigger_id": "ne_ocean",
-      "run_name": "NE run (Easty / South Beach / Sandon)",
       "date": "2027-01-03",
       "start": "2027-01-03T17:00:00+11:00",
       "end": "2027-01-03T19:00:00+11:00",
       "grade": "yellow",
       "peak_median_kn": 13.2,
-      "direction_deg": 52.0,
+      "direction_deg": 56.0,
       "models_agreeing": 2,
       "model_values": {
-        "GFS": 12.6,
+        "GFS": 12.5,
         "UKMO": 13.8
       },
       "title_tags": [
@@ -541,11 +506,11 @@
       "start": "2027-01-03T20:00:00+11:00",
       "end": "2027-01-03T21:00:00+11:00",
       "grade": "watch",
-      "peak_median_kn": 6.7,
+      "peak_median_kn": 7.5,
       "direction_deg": 111.0,
       "models_agreeing": 4,
       "model_values": {
-        "GFS": 7.4,
+        "GFS": 9.0,
         "ECMWF": 6.1,
         "ICON": 4.2,
         "UKMO": 14.4
@@ -639,6 +604,14 @@
       "date": "2027-01-01",
       "start": "2027-01-01T16:00:00+11:00",
       "end": "2027-01-01T17:00:00+11:00",
+      "reason": "single_model",
+      "detail": "only ['icon_seamless'] sees it"
+    },
+    {
+      "trigger_id": "ne_ocean",
+      "date": "2027-01-02",
+      "start": "2027-01-02T19:00:00+11:00",
+      "end": "2027-01-02T21:00:00+11:00",
       "reason": "single_model",
       "detail": "only ['icon_seamless'] sees it"
     }
