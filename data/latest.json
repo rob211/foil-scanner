@@ -1,34 +1,34 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-29T06:03:43.991143+11:00",
+  "generated_at": "2026-12-29T07:01:10.232948+11:00",
   "sources": {
     "open_meteo_sun": {
       "ok": true,
-      "fetched_at": "2026-12-29T06:03:44.251640+11:00",
+      "fetched_at": "2026-12-29T07:01:10.336385+11:00",
       "detail": null,
       "error": null
     },
     "open_meteo_wind_lake": {
       "ok": true,
-      "fetched_at": "2026-12-29T06:03:44.480103+11:00",
+      "fetched_at": "2026-12-29T07:01:10.457792+11:00",
       "detail": null,
       "error": null
     },
     "open_meteo_wind_entrance": {
       "ok": true,
-      "fetched_at": "2026-12-29T06:03:44.661612+11:00",
+      "fetched_at": "2026-12-29T07:01:10.587710+11:00",
       "detail": null,
       "error": null
     },
     "open_meteo_wind_ocean": {
       "ok": true,
-      "fetched_at": "2026-12-29T06:03:44.800871+11:00",
+      "fetched_at": "2026-12-29T07:01:10.712146+11:00",
       "detail": null,
       "error": null
     },
     "open_meteo_marine": {
       "ok": true,
-      "fetched_at": "2026-12-29T06:03:45.237742+11:00",
+      "fetched_at": "2026-12-29T07:01:11.180363+11:00",
       "detail": null,
       "error": null
     },
@@ -397,19 +397,81 @@
       "foil_key": "south_ocean:2027-01-01:11"
     },
     {
+      "trigger_id": "lake_ne_rare",
+      "run_name": "Sailing Club to Oak Flats",
+      "date": "2027-01-03",
+      "start": "2027-01-03T15:00:00+11:00",
+      "end": "2027-01-03T16:00:00+11:00",
+      "grade": "watch",
+      "peak_median_kn": 18.8,
+      "direction_deg": 63.0,
+      "models_agreeing": 1,
+      "model_values": {
+        "ICON": 18.8
+      },
+      "title_tags": [
+        "RARE"
+      ],
+      "notes": [],
+      "swell_m": null,
+      "swell_dir_deg": null,
+      "high_tide": null,
+      "high_tide_m": null,
+      "spots": null,
+      "watch": "1 of 4 models only (needs 2)",
+      "tide_state": null,
+      "confidence": "low (long range)",
+      "live_status": "pending",
+      "event_id": null,
+      "foil_key": "lake_ne_rare:2027-01-03:15"
+    },
+    {
+      "trigger_id": "ne_ocean",
+      "run_name": "NE run (Easty / South Beach / Sandon)",
+      "date": "2027-01-03",
+      "start": "2027-01-03T17:00:00+11:00",
+      "end": "2027-01-03T19:00:00+11:00",
+      "grade": "yellow",
+      "peak_median_kn": 14.7,
+      "direction_deg": 48.0,
+      "models_agreeing": 2,
+      "model_values": {
+        "ICON": 15.6,
+        "UKMO": 13.8
+      },
+      "title_tags": [
+        "cross swell 0.6 m ESE",
+        "2 of 4 models"
+      ],
+      "notes": [
+        "only 2 of 4 models reached the trigger; the others did not see it"
+      ],
+      "swell_m": 0.58,
+      "swell_dir_deg": 104.0,
+      "high_tide": null,
+      "high_tide_m": null,
+      "spots": null,
+      "watch": null,
+      "tide_state": null,
+      "confidence": "low (long range)",
+      "live_status": "pending",
+      "event_id": "9ppn6qc78501jetu84hjbitvbc",
+      "foil_key": "ne_ocean:2027-01-03:17"
+    },
+    {
       "trigger_id": "entrance_swell",
       "run_name": "Lake Entrance (swell)",
       "date": "2027-01-03",
       "start": "2027-01-03T19:00:00+11:00",
       "end": "2027-01-03T20:27:16.363636+11:00",
       "grade": "green",
-      "peak_median_kn": 6.2,
-      "direction_deg": 111.0,
+      "peak_median_kn": 6.9,
+      "direction_deg": 77.0,
       "models_agreeing": 4,
       "model_values": {
         "GFS": 6.2,
         "ECMWF": 6.1,
-        "ICON": 4.2,
+        "ICON": 7.5,
         "UKMO": 14.4
       },
       "title_tags": [],
@@ -433,13 +495,13 @@
       "start": "2027-01-04T06:00:00+11:00",
       "end": "2027-01-04T08:00:00+11:00",
       "grade": "watch",
-      "peak_median_kn": 7.2,
-      "direction_deg": 193.0,
+      "peak_median_kn": 5.4,
+      "direction_deg": 200.0,
       "models_agreeing": 4,
       "model_values": {
         "GFS": 5.1,
         "ECMWF": 5.8,
-        "ICON": 8.7,
+        "ICON": 4.5,
         "UKMO": 12.9
       },
       "title_tags": [
@@ -472,9 +534,9 @@
     },
     {
       "trigger_id": "entrance_ne",
-      "date": "2027-01-02",
-      "start": "2027-01-02T15:00:00+11:00",
-      "end": "2027-01-02T18:00:00+11:00",
+      "date": "2027-01-03",
+      "start": "2027-01-03T14:00:00+11:00",
+      "end": "2027-01-03T18:00:00+11:00",
       "reason": "single_model",
       "detail": "only ['icon_seamless'] sees it"
     },
@@ -501,22 +563,6 @@
       "end": "2026-12-30T18:00:00+11:00",
       "reason": "single_model",
       "detail": "only ['icon_seamless'] sees it"
-    },
-    {
-      "trigger_id": "ne_ocean",
-      "date": "2027-01-02",
-      "start": "2027-01-02T18:00:00+11:00",
-      "end": "2027-01-02T21:00:00+11:00",
-      "reason": "single_model",
-      "detail": "only ['icon_seamless'] sees it"
-    },
-    {
-      "trigger_id": "ne_ocean",
-      "date": "2027-01-03",
-      "start": "2027-01-03T17:00:00+11:00",
-      "end": "2027-01-03T19:00:00+11:00",
-      "reason": "single_model",
-      "detail": "only ['ukmo_seamless'] sees it"
     }
   ]
 }
