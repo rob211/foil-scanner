@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-29T11:40:44.260055+11:00",
+  "generated_at": "2026-12-29T12:01:12.508416+11:00",
   "obs": {
     "station": "Bellambi",
     "time": "2026-12-29T11:30:00+11:00",
@@ -35,8 +35,8 @@
       "location": "ocean",
       "station": "Bellambi",
       "observed_kn": 10.3,
-      "forecast_kn": 10.0,
-      "gap_kn": 0.3,
+      "forecast_kn": 11.2,
+      "gap_kn": -0.9,
       "flagged": false
     }
   ],
