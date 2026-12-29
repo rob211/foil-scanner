@@ -1,36 +1,48 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-30T05:31:14.732084+11:00",
+  "generated_at": "2026-12-30T06:01:16.415738+11:00",
   "obs": {
     "station": "Bellambi",
-    "time": "2026-12-30T05:11:00+11:00",
-    "speed_kn": 21.1,
+    "time": "2026-12-30T05:43:00+11:00",
+    "speed_kn": 23.2,
     "gust_kn": 30.8,
-    "dir_deg": 292.5
+    "dir_deg": 315.0
   },
   "holfuy": null,
   "port_kembla": {
     "station": "Port Kembla Harbour",
-    "time": "2026-12-30T05:00:00+11:00",
-    "speed_kn": 2.2,
-    "gust_kn": 3.8,
-    "dir_deg": 135.0
+    "time": "2026-12-30T05:30:00+11:00",
+    "speed_kn": 5.9,
+    "gust_kn": 14.0,
+    "dir_deg": 315.0
   },
   "checks": [],
-  "alerts": [],
+  "alerts": [
+    {
+      "trigger_id": "entrance_reverse",
+      "run_name": "Entrance reverse run (Boronia Ave)",
+      "station": "Bellambi",
+      "speed_kn": 23.2,
+      "dir_deg": 315.0,
+      "threshold_kn": 20.0,
+      "detail": "Run-in gate today: 10:36-13:38, 23:15-02:49.",
+      "foil_key": "live-alert:2026-12-30:entrance",
+      "created": true
+    }
+  ],
   "bias": [
     {
       "location": "ocean",
       "station": "Bellambi",
-      "observed_kn": 21.1,
-      "forecast_kn": 9.6,
-      "gap_kn": 11.5,
+      "observed_kn": 23.2,
+      "forecast_kn": 10.8,
+      "gap_kn": 12.4,
       "flagged": true
     }
   ],
   "token_expires_at": "2027-07-31 14:00:00 UTC",
   "notes": [
     "Holfuy fetch failed, lake safety-net check skipped this hour: Holfuy 366: missing key 'wind'",
-    "MODEL BUST (ocean): observed 21 kn vs forecast 10 kn at Bellambi"
+    "MODEL BUST (ocean): observed 23 kn vs forecast 11 kn at Bellambi"
   ]
 }
