@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-30T08:23:47.029201+11:00",
+  "generated_at": "2026-12-30T08:31:16.557773+11:00",
   "obs": {
     "station": "Bellambi",
-    "time": "2026-12-30T08:00:00+11:00",
-    "speed_kn": 27.0,
-    "gust_kn": 38.9,
+    "time": "2026-12-30T08:19:00+11:00",
+    "speed_kn": 29.2,
+    "gust_kn": 37.8,
     "dir_deg": 315.0
   },
   "holfuy": null,
@@ -20,7 +20,7 @@
     {
       "foil_key": "entrance_swell:2026-12-30:08",
       "state": "confirmed",
-      "live_line": "wind favourable for the swell: 27 kn NW at 08:00 (Bellambi)"
+      "live_line": "wind favourable for the swell: 29 kn NW at 08:19 (Bellambi)"
     }
   ],
   "alerts": [
@@ -28,7 +28,7 @@
       "trigger_id": "entrance_reverse",
       "run_name": "Entrance reverse run (Boronia Ave)",
       "station": "Bellambi",
-      "speed_kn": 27.0,
+      "speed_kn": 29.2,
       "dir_deg": 315.0,
       "threshold_kn": 20.0,
       "detail": "Run-in gate today: 10:36-13:38, 23:15-02:49.",
@@ -40,15 +40,15 @@
     {
       "location": "ocean",
       "station": "Bellambi",
-      "observed_kn": 27.0,
+      "observed_kn": 29.2,
       "forecast_kn": 8.1,
-      "gap_kn": 18.9,
+      "gap_kn": 21.1,
       "flagged": true
     }
   ],
-  "token_expires_at": null,
+  "token_expires_at": "2027-07-31 14:00:00 UTC",
   "notes": [
     "Holfuy fetch failed, lake safety-net check skipped this hour: Holfuy 366: missing key 'wind'",
-    "MODEL BUST (ocean): observed 27 kn vs forecast 8 kn at Bellambi"
+    "MODEL BUST (ocean): observed 29 kn vs forecast 8 kn at Bellambi"
   ]
 }
