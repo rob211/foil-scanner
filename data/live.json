@@ -1,19 +1,19 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-30T20:01:18.162549+11:00",
+  "generated_at": "2026-12-30T21:01:19.471965+11:00",
   "obs": {
     "station": "Bellambi",
-    "time": "2026-12-30T19:30:00+11:00",
-    "speed_kn": 22.1,
-    "gust_kn": 25.9,
+    "time": "2026-12-30T20:30:00+11:00",
+    "speed_kn": 20.0,
+    "gust_kn": 23.2,
     "dir_deg": 135.0
   },
   "holfuy": null,
   "port_kembla": {
     "station": "Port Kembla Harbour",
-    "time": "2026-12-30T19:30:00+11:00",
-    "speed_kn": 7.0,
-    "gust_kn": 15.1,
+    "time": "2026-12-30T20:30:00+11:00",
+    "speed_kn": 5.9,
+    "gust_kn": 13.0,
     "dir_deg": 180.0
   },
   "checks": [],
@@ -22,15 +22,14 @@
     {
       "location": "ocean",
       "station": "Bellambi",
-      "observed_kn": 22.1,
-      "forecast_kn": 12.9,
-      "gap_kn": 9.2,
-      "flagged": true
+      "observed_kn": 20.0,
+      "forecast_kn": 12.2,
+      "gap_kn": 7.8,
+      "flagged": false
     }
   ],
   "token_expires_at": "2027-07-31 14:00:00 UTC",
   "notes": [
-    "Holfuy fetch failed, lake safety-net check skipped this hour: Holfuy 366: missing key 'wind'",
-    "MODEL BUST (ocean): observed 22 kn vs forecast 13 kn at Bellambi"
+    "Holfuy fetch failed, lake safety-net check skipped this hour: Holfuy 366: missing key 'wind'"
   ]
 }
