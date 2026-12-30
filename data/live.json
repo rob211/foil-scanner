@@ -1,19 +1,19 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-30T21:01:19.471965+11:00",
+  "generated_at": "2026-12-30T23:00:32.760785+11:00",
   "obs": {
     "station": "Bellambi",
-    "time": "2026-12-30T20:30:00+11:00",
-    "speed_kn": 20.0,
-    "gust_kn": 23.2,
-    "dir_deg": 135.0
+    "time": "2026-12-30T22:30:00+11:00",
+    "speed_kn": 16.2,
+    "gust_kn": 20.0,
+    "dir_deg": 157.5
   },
   "holfuy": null,
   "port_kembla": {
     "station": "Port Kembla Harbour",
-    "time": "2026-12-30T20:30:00+11:00",
+    "time": "2026-12-30T22:30:00+11:00",
     "speed_kn": 5.9,
-    "gust_kn": 13.0,
+    "gust_kn": 11.9,
     "dir_deg": 180.0
   },
   "checks": [],
@@ -22,14 +22,15 @@
     {
       "location": "ocean",
       "station": "Bellambi",
-      "observed_kn": 20.0,
-      "forecast_kn": 12.2,
-      "gap_kn": 7.8,
+      "observed_kn": 16.2,
+      "forecast_kn": 11.6,
+      "gap_kn": 4.6,
       "flagged": false
     }
   ],
   "token_expires_at": "2027-07-31 14:00:00 UTC",
   "notes": [
+    "poll gap: 119 min since the last live check (21:01); GitHub shed scheduled runs, live alerts could be that late",
     "Holfuy fetch failed, lake safety-net check skipped this hour: Holfuy 366: missing key 'wind'"
   ]
 }
