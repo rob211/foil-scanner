@@ -1,34 +1,34 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-30T15:01:16.137025+11:00",
+  "generated_at": "2026-12-30T17:01:11.855026+11:00",
   "sources": {
     "open_meteo_sun": {
       "ok": true,
-      "fetched_at": "2026-12-30T15:01:16.297925+11:00",
+      "fetched_at": "2026-12-30T17:01:11.975451+11:00",
       "detail": null,
       "error": null
     },
     "open_meteo_wind_lake": {
       "ok": true,
-      "fetched_at": "2026-12-30T15:01:16.445598+11:00",
+      "fetched_at": "2026-12-30T17:01:12.077787+11:00",
       "detail": null,
       "error": null
     },
     "open_meteo_wind_entrance": {
       "ok": true,
-      "fetched_at": "2026-12-30T15:01:16.617060+11:00",
+      "fetched_at": "2026-12-30T17:01:12.207123+11:00",
       "detail": null,
       "error": null
     },
     "open_meteo_wind_ocean": {
       "ok": true,
-      "fetched_at": "2026-12-30T15:01:17.006138+11:00",
+      "fetched_at": "2026-12-30T17:01:12.335399+11:00",
       "detail": null,
       "error": null
     },
     "open_meteo_marine": {
       "ok": true,
-      "fetched_at": "2026-12-30T15:01:17.529537+11:00",
+      "fetched_at": "2026-12-30T17:01:12.817146+11:00",
       "detail": null,
       "error": null
     },
@@ -98,18 +98,18 @@
     },
     {
       "time": "2026-12-30T11:00:00+11:00",
-      "lake": 13.1,
-      "ocean": 11.6
+      "lake": 12.9,
+      "ocean": 11.4
     },
     {
       "time": "2026-12-30T12:00:00+11:00",
-      "lake": 14.9,
-      "ocean": 12.6
+      "lake": 14.4,
+      "ocean": 12.3
     },
     {
       "time": "2026-12-30T13:00:00+11:00",
-      "lake": 15.7,
-      "ocean": 13.6
+      "lake": 15.4,
+      "ocean": 13.5
     },
     {
       "time": "2026-12-30T14:00:00+11:00",
@@ -118,33 +118,33 @@
     },
     {
       "time": "2026-12-30T15:00:00+11:00",
-      "lake": 16.4,
-      "ocean": 15.2
+      "lake": 16.5,
+      "ocean": 15.3
     },
     {
       "time": "2026-12-30T16:00:00+11:00",
-      "lake": 18.6,
-      "ocean": 16.9
+      "lake": 18.0,
+      "ocean": 16.5
     },
     {
       "time": "2026-12-30T17:00:00+11:00",
-      "lake": 18.1,
-      "ocean": 16.3
+      "lake": 17.5,
+      "ocean": 15.9
     },
     {
       "time": "2026-12-30T18:00:00+11:00",
-      "lake": 15.9,
-      "ocean": 14.9
+      "lake": 16.3,
+      "ocean": 15.2
     },
     {
       "time": "2026-12-30T19:00:00+11:00",
-      "lake": 13.4,
-      "ocean": 13.4
+      "lake": 14.2,
+      "ocean": 14.0
     },
     {
       "time": "2026-12-30T20:00:00+11:00",
-      "lake": 12.7,
-      "ocean": 12.8
+      "lake": 13.0,
+      "ocean": 12.9
     },
     {
       "time": "2026-12-30T21:00:00+11:00",
@@ -317,11 +317,11 @@
       "start": "2027-01-03T18:48:00+11:00",
       "end": "2027-01-03T20:26:40+11:00",
       "grade": "green",
-      "peak_median_kn": 4.1,
-      "direction_deg": 152.0,
+      "peak_median_kn": 3.6,
+      "direction_deg": 142.0,
       "models_agreeing": 4,
       "model_values": {
-        "GFS": 4.2,
+        "GFS": 3.0,
         "ECMWF": 1.7,
         "ICON": 4.1,
         "UKMO": 5.9
@@ -348,10 +348,10 @@
       "end": "2027-01-04T08:00:00+11:00",
       "grade": "watch",
       "peak_median_kn": 9.0,
-      "direction_deg": 200.0,
+      "direction_deg": 198.0,
       "models_agreeing": 4,
       "model_values": {
-        "GFS": 3.3,
+        "GFS": 3.8,
         "ECMWF": 7.0,
         "ICON": 13.0,
         "UKMO": 11.0
@@ -381,11 +381,11 @@
       "start": "2027-01-05T18:00:00+11:00",
       "end": "2027-01-05T21:00:00+11:00",
       "grade": "yellow",
-      "peak_median_kn": 5.9,
-      "direction_deg": 59.0,
+      "peak_median_kn": 6.8,
+      "direction_deg": 61.0,
       "models_agreeing": 4,
       "model_values": {
-        "GFS": 4.3,
+        "GFS": 6.2,
         "ECMWF": 2.6,
         "ICON": 9.4,
         "UKMO": 7.4
@@ -454,7 +454,7 @@
       "trigger_id": "ne_ocean",
       "date": "2027-01-02",
       "start": "2027-01-02T17:00:00+11:00",
-      "end": "2027-01-02T20:00:00+11:00",
+      "end": "2027-01-02T19:00:00+11:00",
       "reason": "cross_swell",
       "detail": "cross swell 1.1 m ESE, 65 deg off the wind"
     },
@@ -464,7 +464,7 @@
       "start": "2027-01-02T16:00:00+11:00",
       "end": "2027-01-02T21:00:00+11:00",
       "reason": "single_model",
-      "detail": "models never agree on the same hour: ['ecmwf_ifs025', 'gfs_seamless', 'ukmo_seamless']"
+      "detail": "models never agree on the same hour: ['ecmwf_ifs025', 'ukmo_seamless']"
     },
     {
       "trigger_id": "ne_ocean",
