@@ -1,34 +1,34 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-31T15:00:23.324648+11:00",
+  "generated_at": "2026-12-31T17:00:25.414464+11:00",
   "sources": {
     "open_meteo_sun": {
       "ok": true,
-      "fetched_at": "2026-12-31T15:00:23.414921+11:00",
+      "fetched_at": "2026-12-31T17:00:25.547093+11:00",
       "detail": null,
       "error": null
     },
     "open_meteo_wind_lake": {
       "ok": true,
-      "fetched_at": "2026-12-31T15:00:23.490139+11:00",
+      "fetched_at": "2026-12-31T17:00:25.677406+11:00",
       "detail": null,
       "error": null
     },
     "open_meteo_wind_entrance": {
       "ok": true,
-      "fetched_at": "2026-12-31T15:00:23.661565+11:00",
+      "fetched_at": "2026-12-31T17:00:25.801398+11:00",
       "detail": null,
       "error": null
     },
     "open_meteo_wind_ocean": {
       "ok": true,
-      "fetched_at": "2026-12-31T15:00:23.744262+11:00",
+      "fetched_at": "2026-12-31T17:00:25.904632+11:00",
       "detail": null,
       "error": null
     },
     "open_meteo_marine": {
       "ok": true,
-      "fetched_at": "2026-12-31T15:00:24.125722+11:00",
+      "fetched_at": "2026-12-31T17:00:26.358597+11:00",
       "detail": null,
       "error": null
     },
@@ -138,8 +138,8 @@
     },
     {
       "time": "2026-12-31T19:00:00+11:00",
-      "lake": 7.2,
-      "ocean": 8.9
+      "lake": 6.2,
+      "ocean": 7.8
     },
     {
       "time": "2026-12-31T20:00:00+11:00",
@@ -199,11 +199,11 @@
       "end": "2027-01-01T20:00:00+11:00",
       "grade": "watch",
       "peak_median_kn": 16.9,
-      "direction_deg": 165.0,
+      "direction_deg": 166.0,
       "models_agreeing": 2,
       "model_values": {
-        "ICON": 17.3,
-        "UKMO": 16.5
+        "ICON": 17.4,
+        "UKMO": 16.3
       },
       "title_tags": [],
       "notes": [],
@@ -253,11 +253,11 @@
       "start": "2027-01-05T18:00:00+11:00",
       "end": "2027-01-05T21:00:00+11:00",
       "grade": "yellow",
-      "peak_median_kn": 3.9,
-      "direction_deg": 45.0,
+      "peak_median_kn": 3.5,
+      "direction_deg": 48.0,
       "models_agreeing": 4,
       "model_values": {
-        "GFS": 5.2,
+        "GFS": 3.3,
         "ECMWF": 2.5,
         "ICON": 4.2,
         "UKMO": 3.6
@@ -321,11 +321,11 @@
       "start": "2027-01-06T08:32:18.461538+11:00",
       "end": "2027-01-06T10:32:18.461538+11:00",
       "grade": "red",
-      "peak_median_kn": 5.5,
-      "direction_deg": 325.0,
+      "peak_median_kn": 5.6,
+      "direction_deg": 326.0,
       "models_agreeing": 4,
       "model_values": {
-        "GFS": 5.1,
+        "GFS": 5.2,
         "ECMWF": 3.6,
         "ICON": 5.9,
         "UKMO": 7.5
@@ -352,10 +352,10 @@
       "end": "2027-01-06T21:00:00+11:00",
       "grade": "green",
       "peak_median_kn": 6.2,
-      "direction_deg": 294.0,
+      "direction_deg": 314.0,
       "models_agreeing": 4,
       "model_values": {
-        "GFS": 12.0,
+        "GFS": 9.0,
         "ECMWF": 2.0,
         "ICON": 7.2,
         "UKMO": 5.1
@@ -380,6 +380,14 @@
     }
   ],
   "near_misses": [
+    {
+      "trigger_id": "entrance_ne",
+      "date": "2027-01-02",
+      "start": "2027-01-02T15:00:00+11:00",
+      "end": "2027-01-02T17:00:00+11:00",
+      "reason": "single_model",
+      "detail": "only ['gfs_seamless'] sees it"
+    },
     {
       "trigger_id": "entrance_swell",
       "date": "2027-01-05",
@@ -410,7 +418,7 @@
       "start": "2027-01-02T17:00:00+11:00",
       "end": "2027-01-02T21:00:00+11:00",
       "reason": "cross_swell",
-      "detail": "cross swell 1.1 m ESE, 74 deg off the wind"
+      "detail": "cross swell 1.0 m ESE, 63 deg off the wind"
     },
     {
       "trigger_id": "ne_ocean",
