@@ -1,42 +1,30 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-31T14:00:30.675922+11:00",
+  "generated_at": "2026-12-31T14:30:23.653985+11:00",
   "obs": {
     "station": "Bellambi",
-    "time": "2026-12-31T13:30:00+11:00",
-    "speed_kn": 10.8,
-    "gust_kn": 15.1,
-    "dir_deg": 67.5
+    "time": "2026-12-31T14:00:00+11:00",
+    "speed_kn": 10.3,
+    "gust_kn": 13.0,
+    "dir_deg": 112.5
   },
   "holfuy": null,
   "port_kembla": {
     "station": "Port Kembla Harbour",
-    "time": "2026-12-31T13:30:00+11:00",
-    "speed_kn": 3.8,
+    "time": "2026-12-31T14:00:00+11:00",
+    "speed_kn": 4.9,
     "gust_kn": 9.2,
-    "dir_deg": 180.0
+    "dir_deg": 202.5
   },
   "checks": [],
-  "alerts": [
-    {
-      "trigger_id": "ne_ocean",
-      "run_name": "NE ocean runs",
-      "station": "Bellambi",
-      "speed_kn": 10.8,
-      "dir_deg": 67.5,
-      "threshold_kn": 10.0,
-      "detail": "",
-      "foil_key": "live-alert:2026-12-31:ocean",
-      "created": true
-    }
-  ],
+  "alerts": [],
   "bias": [
     {
       "location": "ocean",
       "station": "Bellambi",
-      "observed_kn": 10.8,
+      "observed_kn": 10.3,
       "forecast_kn": 10.4,
-      "gap_kn": 0.4,
+      "gap_kn": -0.1,
       "flagged": false
     }
   ],
