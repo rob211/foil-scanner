@@ -1,34 +1,34 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-01T19:01:05.561754+11:00",
+  "generated_at": "2027-01-01T21:01:06.850943+11:00",
   "sources": {
     "open_meteo_sun": {
       "ok": true,
-      "fetched_at": "2027-01-01T19:01:05.677747+11:00",
+      "fetched_at": "2027-01-01T21:01:07.062584+11:00",
       "detail": null,
       "error": null
     },
     "open_meteo_wind_lake": {
       "ok": true,
-      "fetched_at": "2027-01-01T19:01:05.798521+11:00",
+      "fetched_at": "2027-01-01T21:01:07.228426+11:00",
       "detail": null,
       "error": null
     },
     "open_meteo_wind_entrance": {
       "ok": true,
-      "fetched_at": "2027-01-01T19:01:05.930619+11:00",
+      "fetched_at": "2027-01-01T21:01:07.440629+11:00",
       "detail": null,
       "error": null
     },
     "open_meteo_wind_ocean": {
       "ok": true,
-      "fetched_at": "2027-01-01T19:01:06.058476+11:00",
+      "fetched_at": "2027-01-01T21:01:07.677463+11:00",
       "detail": null,
       "error": null
     },
     "open_meteo_marine": {
       "ok": true,
-      "fetched_at": "2027-01-01T19:01:06.499082+11:00",
+      "fetched_at": "2027-01-01T21:01:08.139669+11:00",
       "detail": null,
       "error": null
     },
@@ -260,7 +260,7 @@
       "models_agreeing": 4,
       "model_values": {
         "GFS": 4.2,
-        "ECMWF": 4.9,
+        "ECMWF": 5.1,
         "ICON": 7.2,
         "UKMO": 3.6
       },
@@ -294,7 +294,7 @@
       "models_agreeing": 4,
       "model_values": {
         "GFS": 5.9,
-        "ECMWF": 3.6,
+        "ECMWF": 3.9,
         "ICON": 4.3,
         "UKMO": 5.4
       },
@@ -324,11 +324,11 @@
       "end": "2027-01-06T10:36:55.384615+11:00",
       "grade": "red",
       "peak_median_kn": 5.1,
-      "direction_deg": 354.0,
+      "direction_deg": 349.0,
       "models_agreeing": 4,
       "model_values": {
         "GFS": 5.4,
-        "ECMWF": 3.3,
+        "ECMWF": 1.2,
         "ICON": 4.9,
         "UKMO": 7.5
       },
@@ -354,11 +354,11 @@
       "end": "2027-01-06T21:00:00+11:00",
       "grade": "green",
       "peak_median_kn": 3.2,
-      "direction_deg": 325.0,
+      "direction_deg": 81.0,
       "models_agreeing": 4,
       "model_values": {
         "GFS": 3.9,
-        "ECMWF": 1.7,
+        "ECMWF": 1.4,
         "ICON": 5.7,
         "UKMO": 2.5
       },
@@ -387,12 +387,12 @@
       "start": "2027-01-07T06:00:00+11:00",
       "end": "2027-01-07T09:12:00+11:00",
       "grade": "green",
-      "peak_median_kn": 10.3,
+      "peak_median_kn": 10.7,
       "direction_deg": 203.0,
       "models_agreeing": 4,
       "model_values": {
         "GFS": 11.5,
-        "ECMWF": 9.1,
+        "ECMWF": 9.9,
         "ICON": 3.2,
         "UKMO": 14.9
       },
@@ -449,11 +449,11 @@
       "end": "2027-01-07T11:00:00+11:00",
       "grade": "watch",
       "peak_median_kn": 14.9,
-      "direction_deg": 165.0,
+      "direction_deg": 168.0,
       "models_agreeing": 4,
       "model_values": {
         "GFS": 15.5,
-        "ECMWF": 10.4,
+        "ECMWF": 11.6,
         "ICON": 14.4,
         "UKMO": 16.4
       },
