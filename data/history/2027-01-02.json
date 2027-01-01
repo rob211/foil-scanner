@@ -1,34 +1,34 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-02T03:43:06.926244+11:00",
+  "generated_at": "2027-01-02T05:01:06.417332+11:00",
   "sources": {
     "open_meteo_sun": {
       "ok": true,
-      "fetched_at": "2027-01-02T03:43:07.024799+11:00",
+      "fetched_at": "2027-01-02T05:01:06.492326+11:00",
       "detail": null,
       "error": null
     },
     "open_meteo_wind_lake": {
       "ok": true,
-      "fetched_at": "2027-01-02T03:43:07.203628+11:00",
+      "fetched_at": "2027-01-02T05:01:06.565224+11:00",
       "detail": null,
       "error": null
     },
     "open_meteo_wind_entrance": {
       "ok": true,
-      "fetched_at": "2027-01-02T03:43:07.391905+11:00",
+      "fetched_at": "2027-01-02T05:01:06.638204+11:00",
       "detail": null,
       "error": null
     },
     "open_meteo_wind_ocean": {
       "ok": true,
-      "fetched_at": "2027-01-02T03:43:07.489968+11:00",
+      "fetched_at": "2027-01-02T05:01:06.713917+11:00",
       "detail": null,
       "error": null
     },
     "open_meteo_marine": {
       "ok": true,
-      "fetched_at": "2027-01-02T03:43:07.927347+11:00",
+      "fetched_at": "2027-01-02T05:01:07.315206+11:00",
       "detail": null,
       "error": null
     },
@@ -48,13 +48,13 @@
     },
     {
       "time": "2027-01-02T01:00:00+11:00",
-      "lake": 5.2,
-      "ocean": 7.6
+      "lake": 5.1,
+      "ocean": 7.5
     },
     {
       "time": "2027-01-02T02:00:00+11:00",
-      "lake": 4.6,
-      "ocean": 7.3
+      "lake": 4.7,
+      "ocean": 7.4
     },
     {
       "time": "2027-01-02T03:00:00+11:00",
@@ -89,7 +89,7 @@
     {
       "time": "2027-01-02T09:00:00+11:00",
       "lake": 3.3,
-      "ocean": 6.3
+      "ocean": 6.2
     },
     {
       "time": "2027-01-02T10:00:00+11:00",
@@ -113,23 +113,23 @@
     },
     {
       "time": "2027-01-02T14:00:00+11:00",
-      "lake": 12.3,
-      "ocean": 12.4
+      "lake": 12.2,
+      "ocean": 12.3
     },
     {
       "time": "2027-01-02T15:00:00+11:00",
-      "lake": 13.0,
+      "lake": 13.1,
       "ocean": 12.8
     },
     {
       "time": "2027-01-02T16:00:00+11:00",
-      "lake": 13.7,
-      "ocean": 13.2
+      "lake": 13.9,
+      "ocean": 13.4
     },
     {
       "time": "2027-01-02T17:00:00+11:00",
-      "lake": 14.2,
-      "ocean": 13.7
+      "lake": 14.1,
+      "ocean": 13.6
     },
     {
       "time": "2027-01-02T18:00:00+11:00",
@@ -138,23 +138,23 @@
     },
     {
       "time": "2027-01-02T19:00:00+11:00",
-      "lake": 11.7,
-      "ocean": 11.9
+      "lake": 12.1,
+      "ocean": 12.2
     },
     {
       "time": "2027-01-02T20:00:00+11:00",
-      "lake": 9.8,
-      "ocean": 10.7
+      "lake": 10.0,
+      "ocean": 10.8
     },
     {
       "time": "2027-01-02T21:00:00+11:00",
-      "lake": 7.3,
+      "lake": 7.2,
       "ocean": 8.9
     },
     {
       "time": "2027-01-02T22:00:00+11:00",
       "lake": 6.7,
-      "ocean": 8.6
+      "ocean": 8.5
     },
     {
       "time": "2027-01-02T23:00:00+11:00",
@@ -203,11 +203,11 @@
       "start": "2027-01-05T20:00:00+11:00",
       "end": "2027-01-05T21:00:00+11:00",
       "grade": "watch",
-      "peak_median_kn": 5.9,
-      "direction_deg": 60.0,
+      "peak_median_kn": 4.6,
+      "direction_deg": 82.0,
       "models_agreeing": 4,
       "model_values": {
-        "GFS": 5.8,
+        "GFS": 3.3,
         "ECMWF": 2.6,
         "ICON": 5.9,
         "UKMO": 5.9
@@ -237,11 +237,11 @@
       "start": "2027-01-06T06:00:00+11:00",
       "end": "2027-01-06T08:36:55.384615+11:00",
       "grade": "green",
-      "peak_median_kn": 3.8,
-      "direction_deg": 296.0,
+      "peak_median_kn": 3.6,
+      "direction_deg": 291.0,
       "models_agreeing": 4,
       "model_values": {
-        "GFS": 4.5,
+        "GFS": 3.5,
         "ECMWF": 3.8,
         "ICON": 3.8,
         "UKMO": 2.8
@@ -271,11 +271,11 @@
       "start": "2027-01-06T08:36:55.384615+11:00",
       "end": "2027-01-06T10:36:55.384615+11:00",
       "grade": "green",
-      "peak_median_kn": 4.9,
-      "direction_deg": 7.0,
+      "peak_median_kn": 4.5,
+      "direction_deg": 10.0,
       "models_agreeing": 4,
       "model_values": {
-        "GFS": 5.1,
+        "GFS": 4.3,
         "ECMWF": 2.6,
         "ICON": 4.6,
         "UKMO": 5.1
@@ -301,11 +301,11 @@
       "start": "2027-01-06T15:25:00+11:00",
       "end": "2027-01-06T21:00:00+11:00",
       "grade": "green",
-      "peak_median_kn": 3.3,
-      "direction_deg": 319.0,
+      "peak_median_kn": 3.7,
+      "direction_deg": 358.0,
       "models_agreeing": 4,
       "model_values": {
-        "GFS": 4.9,
+        "GFS": 7.0,
         "ECMWF": 1.7,
         "ICON": 5.7,
         "UKMO": 0.9
@@ -335,11 +335,11 @@
       "start": "2027-01-07T06:00:00+11:00",
       "end": "2027-01-07T09:12:51.428571+11:00",
       "grade": "green",
-      "peak_median_kn": 6.2,
-      "direction_deg": 191.0,
+      "peak_median_kn": 3.4,
+      "direction_deg": 188.0,
       "models_agreeing": 4,
       "model_values": {
-        "GFS": 9.1,
+        "GFS": 3.6,
         "ECMWF": 2.0,
         "ICON": 3.2,
         "UKMO": 9.9
@@ -369,11 +369,11 @@
       "start": "2027-01-07T09:12:51.428571+11:00",
       "end": "2027-01-07T11:12:51.428571+11:00",
       "grade": "green",
-      "peak_median_kn": 12.1,
-      "direction_deg": 156.0,
+      "peak_median_kn": 8.8,
+      "direction_deg": 143.0,
       "models_agreeing": 4,
       "model_values": {
-        "GFS": 12.9,
+        "GFS": 6.1,
         "ECMWF": 6.2,
         "ICON": 14.4,
         "UKMO": 11.3
@@ -450,26 +450,26 @@
       "trigger_id": "ne_ocean",
       "run_name": "NE run (Easty / South Beach / Sandon)",
       "date": "2027-01-08",
-      "start": "2027-01-08T15:00:00+11:00",
+      "start": "2027-01-08T14:00:00+11:00",
       "end": "2027-01-08T19:00:00+11:00",
       "grade": "yellow",
-      "peak_median_kn": 12.0,
-      "direction_deg": 62.0,
+      "peak_median_kn": 12.9,
+      "direction_deg": 59.0,
       "models_agreeing": 2,
       "model_values": {
-        "ECMWF": 11.9,
-        "ICON": 12.1
+        "GFS": 13.9,
+        "ICON": 11.8
       },
       "title_tags": [
         "off-angle ENE",
         "2 of 4 models"
       ],
       "notes": [
-        "aligned swell 0.5 m E",
+        "aligned swell 0.6 m ENE",
         "only 2 of 4 models reached the trigger; the others did not see it"
       ],
-      "swell_m": 0.52,
-      "swell_dir_deg": 80.0,
+      "swell_m": 0.58,
+      "swell_dir_deg": 77.0,
       "high_tide": null,
       "high_tide_m": null,
       "spots": null,
@@ -477,8 +477,8 @@
       "tide_state": null,
       "confidence": "low (long range)",
       "live_status": "pending",
-      "event_id": "5ja80cnrh0uq1anrq1rbr72o0s",
-      "foil_key": "ne_ocean:2027-01-08:15"
+      "event_id": "ojsnenrv7st6j750n4lsr1mcpo",
+      "foil_key": "ne_ocean:2027-01-08:14"
     },
     {
       "trigger_id": "entrance_swell",
@@ -488,10 +488,10 @@
       "end": "2027-01-08T21:00:00+11:00",
       "grade": "yellow",
       "peak_median_kn": 4.9,
-      "direction_deg": 25.0,
+      "direction_deg": 27.0,
       "models_agreeing": 3,
       "model_values": {
-        "GFS": 7.7,
+        "GFS": 8.0,
         "ECMWF": 4.9,
         "ICON": 4.9
       },
