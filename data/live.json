@@ -1,36 +1,48 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-02T16:31:08.241191+11:00",
+  "generated_at": "2027-01-02T17:01:07.951172+11:00",
   "obs": {
     "station": "Bellambi",
-    "time": "2027-01-02T16:00:00+11:00",
-    "speed_kn": 16.2,
-    "gust_kn": 18.9,
+    "time": "2027-01-02T16:30:00+11:00",
+    "speed_kn": 17.3,
+    "gust_kn": 20.0,
     "dir_deg": 22.5
   },
   "holfuy": null,
   "port_kembla": {
     "station": "Port Kembla Harbour",
-    "time": "2027-01-02T16:00:00+11:00",
-    "speed_kn": 10.8,
-    "gust_kn": 15.1,
+    "time": "2027-01-02T16:30:00+11:00",
+    "speed_kn": 13.0,
+    "gust_kn": 17.3,
     "dir_deg": 45.0
   },
   "checks": [
     {
       "foil_key": "ne_ocean:2027-01-02:16",
       "state": "confirmed",
-      "live_line": "16 kn NNE at 16:00 (Bellambi), forecast 14.8 kn"
+      "live_line": "17 kn NNE at 16:30 (Bellambi), forecast 14.8 kn"
     }
   ],
-  "alerts": [],
+  "alerts": [
+    {
+      "trigger_id": "entrance_ne",
+      "run_name": "Lake Entrance (NE wind)",
+      "station": "Bellambi",
+      "speed_kn": 17.3,
+      "dir_deg": 22.5,
+      "threshold_kn": 16.2,
+      "detail": "Run-out gate today: 05:36-07:36, 17:53-19:53.",
+      "foil_key": "live-alert:2027-01-02:entrance",
+      "created": true
+    }
+  ],
   "bias": [
     {
       "location": "ocean",
       "station": "Bellambi",
-      "observed_kn": 16.2,
-      "forecast_kn": 13.9,
-      "gap_kn": 2.3,
+      "observed_kn": 17.3,
+      "forecast_kn": 14.6,
+      "gap_kn": 2.7,
       "flagged": false
     }
   ],
